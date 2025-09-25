@@ -1,0 +1,69 @@
+SIZING AND BODY TYPE ANALYSIS
+----------
+
+Q20: Is available sizing appropriate for body types?
+--------------------------------------------------
+Total responses: 103
+No: 38 (36.9%)
+Yes: 33 (32.0%)
+Not sure: 32 (31.1%)
+
+Q21: How would you describe your body type?
+--------------------------------------------------
+Total responses: 103
+Hourglass (balanced bust/hips, narrower waist): 48 (46.6%)
+Pear (wider hips/thighs): 29 (28.2%)
+Rectangle (similar proportions throughout): 13 (12.6%)
+Apple (wider midsection): 9 (8.7%)
+I don't feel comfortable answering this question considering the study supervisor is male..: 1 (1.0%)
+Plus size: 1 (1.0%)
+Triangle unfortunately : 1 (1.0%)
+I’m slim but also have hips and thighs and bigger chest: 1 (1.0%)
+
+Q23: How can brands improve their sizing options?
+--------------------------------------------------
+Total responses: 74
+
+Sentiment Analysis:
+Neutral: 38 (51.4%)
+Positive: 32 (43.2%)
+Negative: 4 (5.4%)
+
+Theme Analysis:
+Size Range: 5 (6.8%)
+Fit Accuracy: 1 (1.4%)
+Inclusivity: 10 (13.5%)
+Size Guide: 1 (1.4%)
+Customization: 4 (5.4%)
+
+Top Words:
+cover: 27
+dry: 21
+hijab: 21
+fit: 19
+water: 18
+comfort: 17
+body: 14
+important: 13
+fast: 13
+feel: 13
+
+Theme Examples:
+
+Size Range:
+  - More variety of designs like a 53 or 55
+  - Add more sizes
+
+Fit Accuracy:
+  - Give accurate sizing 
+
+Inclusivity:
+  - a wide scale of sizing to make sure it is inclusive and so that you can size up or down if needed fo...
+  - Being more inclusive 
+
+Size Guide:
+  - make half sizes!! not all women have the same measurements, and a lot of the times things will eithe...
+
+Customization:
+  - For them to recommend which size to get depending on the usual size you wear. For example if you usu...
+  - They can be more aware of different body types and how one size does not fit all - use different str...

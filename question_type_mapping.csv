@@ -1,0 +1,64 @@
+Question_Number,Column_Name,Question_Type
+5,ID,single
+6,Start time,multi
+7,Completion time,ordinal
+8,Email,ordinal
+9,Name,single
+10,Last modified time,single
+11,"بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ
+
+Informed Participation
+
+As Salamu Alaikum wa Rahmatullahi Wa Baraktuh.
+You are being invited to take part in a survey for a research project. Before you begin...",multi
+12,"I declare I have read and understand the participation consent information presented above. If you select No, please do not continue with the survey.",single
+13,"Informed Consent
+I confirm the following:I am aged 18 or above.I was given contact details for this study.I have an informed understanding regarding how this information will be used. I understand...",single
+14,"Are you a Muslim woman? Note: this survey is only for Muslim women, if no please do not proceed.",likert
+14,What is your age group?,likert
+14,How would you describe your ethnic or cultural background?(Select all which apply),likert
+14,How would you describe your level of religious observance?  ,likert
+14,What is your approximate monthly personal income (after tax)?,likert
+14,Where do you usually shop for modest swimwear?,likert
+14,How often do you purchase modest swimwear?,likert
+14,When do you usually need modest swimwear?,likert
+15,"If you were to buy modest swimwear today, what’s the most you would pay for a high-quality, durable design?",single
+16,What size do you typically wear when purchasing modest swimwear or clothing?,multi
+17,Fit/Sizing ,text
+18,Colour/ Design options,multi
+19,Fabric Quality,single
+20,Comfort,single
+21,Coverage/ Covering the awrah,single
+22,Durability,multi
+23,Swim performance,text
+24,Affordability,single
+25,What does modesty/coverage look like to you?,text
+26,What would you expect in terms of material design and aesthetic(visually) from modest swimwear. Please select all which apply.,ordinal
+27,In reference to the previous question. Why did you select these options?,ordinal
+28,Which material suits you best? (Select 2),text
+29,Have you ever avoided swimming due to lack of suitable modest swimwear?,ordinal
+29,Do you find the most available sizing e.g. 50-60 or S-L is appropriate and representative of body types?,ordinal
+30,How would you describe your body type?,text
+31,Would you expect any of the following to be available for purchase alongside modest swimwear? (Select all that apply),text
+32,"In short, how can brands improve their sizing options.",single
+33,"In your opinion, what is the biggest barrier to accessing modest swimwear that suits your needs?",single
+34,Do you think current brands understand the needs of Muslim women regarding modest swimwear? Such as full awrah coverage. Why or why not?,text
+35,I purchase..,single
+36,"How often do you wear modest swimwear? 
+",text
+37,Why/why not?,text
+38,Modest swimwear ,multi
+39,"Everyday wear modest clothing (e.g. thobe,shalwar, thoub, baati, abaya etc..)",single
+40,How does this affect your purchasing ,text
+41,How does this affect your choice to purchase from a brand?,single
+42,Do you feel current modest swimwear prioritises fashion trends or modesty values?,text
+999,Have you felt excluded or misrepresented by how modest swimwear is advertised?,unspecified
+999,Have you ever felt alienated or misrepresented by how modest swimwear is advertised or portrayed in the media?,unspecified
+999,Do you feel included in conversations about what modest swimwear should look like or offer?,unspecified
+999,How can brands or researchers involve people like you more in shaping modest swimwear?,unspecified
+999,"Do you feel people try to speak on your lived experience as a Muslim woman? For example your modesty. If yes, how?",unspecified
+999,Who or what influences your decision when choosing modest swimwear? (Multiple Choice- Select all which apply),unspecified
+999,"In your view, is modest clothing for Muslim women today shaped by any dominant cultural or aesthetic influences?",unspecified
+999,Follow up from previous question: What do you think contributes to these dominant influences on modest clothing?,unspecified
+999,Would you be interested in a brand that incorporates your culture and not just one specific culture?,unspecified
+999,Are there any improvements/ comments/ recommendations that you would like to offer about modest swimwear yet to be addressed?,unspecified

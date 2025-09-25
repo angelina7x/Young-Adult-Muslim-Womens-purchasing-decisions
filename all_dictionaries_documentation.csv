@@ -1,0 +1,2444 @@
+Dictionary_Name,Key,Value,Value_Type
+__builtins__,__name__,builtins,str
+__builtins__,__doc__,"Built-in functions, types, exceptions, and other objects.
+
+This module provides direct access to all 'built-in'
+identifiers of Python; for example, builtins.len is
+the full name for the built-in function len().
+
+This module is not normally accessed explicitly by most
+applications, but can be useful in modules that provide
+objects with the same name as a built-in value, but in
+which the built-in of that name is also needed.",str
+__builtins__,__package__,,str
+__builtins__,__loader__,<class '_frozen_importlib.BuiltinImporter'>,type
+__builtins__,__spec__,"ModuleSpec(name='builtins', loader=<class '_frozen_importlib.BuiltinImporter'>, origin='built-in')",ModuleSpec
+__builtins__,__build_class__,<built-in function __build_class__>,builtin_function_or_method
+__builtins__,__import__,<built-in function __import__>,builtin_function_or_method
+__builtins__,abs,<built-in function abs>,builtin_function_or_method
+__builtins__,all,<built-in function all>,builtin_function_or_method
+__builtins__,any,<built-in function any>,builtin_function_or_method
+__builtins__,ascii,<built-in function ascii>,builtin_function_or_method
+__builtins__,bin,<built-in function bin>,builtin_function_or_method
+__builtins__,breakpoint,<built-in function breakpoint>,builtin_function_or_method
+__builtins__,callable,<built-in function callable>,builtin_function_or_method
+__builtins__,chr,<built-in function chr>,builtin_function_or_method
+__builtins__,compile,<built-in function compile>,builtin_function_or_method
+__builtins__,delattr,<built-in function delattr>,builtin_function_or_method
+__builtins__,dir,<built-in function dir>,builtin_function_or_method
+__builtins__,divmod,<built-in function divmod>,builtin_function_or_method
+__builtins__,eval,<built-in function eval>,builtin_function_or_method
+__builtins__,exec,<built-in function exec>,builtin_function_or_method
+__builtins__,format,<built-in function format>,builtin_function_or_method
+__builtins__,getattr,<built-in function getattr>,builtin_function_or_method
+__builtins__,globals,<built-in function globals>,builtin_function_or_method
+__builtins__,hasattr,<built-in function hasattr>,builtin_function_or_method
+__builtins__,hash,<built-in function hash>,builtin_function_or_method
+__builtins__,hex,<built-in function hex>,builtin_function_or_method
+__builtins__,id,<built-in function id>,builtin_function_or_method
+__builtins__,input,<bound method Kernel.raw_input of <spyder_kernels.console.kernel.SpyderKernel object at 0x0000020B06CDF0B0>>,method
+__builtins__,isinstance,<built-in function isinstance>,builtin_function_or_method
+__builtins__,issubclass,<built-in function issubclass>,builtin_function_or_method
+__builtins__,iter,<built-in function iter>,builtin_function_or_method
+__builtins__,aiter,<built-in function aiter>,builtin_function_or_method
+__builtins__,len,<built-in function len>,builtin_function_or_method
+__builtins__,locals,<built-in function locals>,builtin_function_or_method
+__builtins__,max,<built-in function max>,builtin_function_or_method
+__builtins__,min,<built-in function min>,builtin_function_or_method
+__builtins__,next,<built-in function next>,builtin_function_or_method
+__builtins__,anext,<built-in function anext>,builtin_function_or_method
+__builtins__,oct,<built-in function oct>,builtin_function_or_method
+__builtins__,ord,<built-in function ord>,builtin_function_or_method
+__builtins__,pow,<built-in function pow>,builtin_function_or_method
+__builtins__,print,<built-in function print>,builtin_function_or_method
+__builtins__,repr,<built-in function repr>,builtin_function_or_method
+__builtins__,round,<built-in function round>,builtin_function_or_method
+__builtins__,setattr,<built-in function setattr>,builtin_function_or_method
+__builtins__,sorted,<built-in function sorted>,builtin_function_or_method
+__builtins__,sum,<built-in function sum>,builtin_function_or_method
+__builtins__,vars,<built-in function vars>,builtin_function_or_method
+__builtins__,None,,NoneType
+__builtins__,Ellipsis,Ellipsis,ellipsis
+__builtins__,NotImplemented,NotImplemented,NotImplementedType
+__builtins__,FALSE,FALSE,bool
+__builtins__,TRUE,TRUE,bool
+__builtins__,bool,<class 'bool'>,type
+__builtins__,memoryview,<class 'memoryview'>,type
+__builtins__,bytearray,<class 'bytearray'>,type
+__builtins__,bytes,<class 'bytes'>,type
+__builtins__,classmethod,<class 'classmethod'>,type
+__builtins__,complex,<class 'complex'>,type
+__builtins__,dict,<class 'dict'>,type
+__builtins__,enumerate,<class 'enumerate'>,type
+__builtins__,filter,<class 'filter'>,type
+__builtins__,float,<class 'float'>,type
+__builtins__,frozenset,<class 'frozenset'>,type
+__builtins__,property,<class 'property'>,type
+__builtins__,int,<class 'int'>,type
+__builtins__,list,<class 'list'>,type
+__builtins__,map,<class 'map'>,type
+__builtins__,object,<class 'object'>,type
+__builtins__,range,<class 'range'>,type
+__builtins__,reversed,<class 'reversed'>,type
+__builtins__,set,<class 'set'>,type
+__builtins__,slice,<class 'slice'>,type
+__builtins__,staticmethod,<class 'staticmethod'>,type
+__builtins__,str,<class 'str'>,type
+__builtins__,super,<class 'super'>,type
+__builtins__,tuple,<class 'tuple'>,type
+__builtins__,type,<class 'type'>,type
+__builtins__,zip,<class 'zip'>,type
+__builtins__,__debug__,TRUE,bool
+__builtins__,BaseException,<class 'BaseException'>,type
+__builtins__,BaseExceptionGroup,<class 'BaseExceptionGroup'>,type
+__builtins__,Exception,<class 'Exception'>,type
+__builtins__,GeneratorExit,<class 'GeneratorExit'>,type
+__builtins__,KeyboardInterrupt,<class 'KeyboardInterrupt'>,type
+__builtins__,SystemExit,<class 'SystemExit'>,type
+__builtins__,ArithmeticError,<class 'ArithmeticError'>,type
+__builtins__,AssertionError,<class 'AssertionError'>,type
+__builtins__,AttributeError,<class 'AttributeError'>,type
+__builtins__,BufferError,<class 'BufferError'>,type
+__builtins__,EOFError,<class 'EOFError'>,type
+__builtins__,ImportError,<class 'ImportError'>,type
+__builtins__,LookupError,<class 'LookupError'>,type
+__builtins__,MemoryError,<class 'MemoryError'>,type
+__builtins__,NameError,<class 'NameError'>,type
+__builtins__,OSError,<class 'OSError'>,type
+__builtins__,ReferenceError,<class 'ReferenceError'>,type
+__builtins__,RuntimeError,<class 'RuntimeError'>,type
+__builtins__,StopAsyncIteration,<class 'StopAsyncIteration'>,type
+__builtins__,StopIteration,<class 'StopIteration'>,type
+__builtins__,SyntaxError,<class 'SyntaxError'>,type
+__builtins__,SystemError,<class 'SystemError'>,type
+__builtins__,TypeError,<class 'TypeError'>,type
+__builtins__,ValueError,<class 'ValueError'>,type
+__builtins__,Warning,<class 'Warning'>,type
+__builtins__,FloatingPointError,<class 'FloatingPointError'>,type
+__builtins__,OverflowError,<class 'OverflowError'>,type
+__builtins__,ZeroDivisionError,<class 'ZeroDivisionError'>,type
+__builtins__,BytesWarning,<class 'BytesWarning'>,type
+__builtins__,DeprecationWarning,<class 'DeprecationWarning'>,type
+__builtins__,EncodingWarning,<class 'EncodingWarning'>,type
+__builtins__,FutureWarning,<class 'FutureWarning'>,type
+__builtins__,ImportWarning,<class 'ImportWarning'>,type
+__builtins__,PendingDeprecationWarning,<class 'PendingDeprecationWarning'>,type
+__builtins__,ResourceWarning,<class 'ResourceWarning'>,type
+__builtins__,RuntimeWarning,<class 'RuntimeWarning'>,type
+__builtins__,SyntaxWarning,<class 'SyntaxWarning'>,type
+__builtins__,UnicodeWarning,<class 'UnicodeWarning'>,type
+__builtins__,UserWarning,<class 'UserWarning'>,type
+__builtins__,BlockingIOError,<class 'BlockingIOError'>,type
+__builtins__,ChildProcessError,<class 'ChildProcessError'>,type
+__builtins__,ConnectionError,<class 'ConnectionError'>,type
+__builtins__,FileExistsError,<class 'FileExistsError'>,type
+__builtins__,FileNotFoundError,<class 'FileNotFoundError'>,type
+__builtins__,InterruptedError,<class 'InterruptedError'>,type
+__builtins__,IsADirectoryError,<class 'IsADirectoryError'>,type
+__builtins__,NotADirectoryError,<class 'NotADirectoryError'>,type
+__builtins__,PermissionError,<class 'PermissionError'>,type
+__builtins__,ProcessLookupError,<class 'ProcessLookupError'>,type
+__builtins__,TimeoutError,<class 'TimeoutError'>,type
+__builtins__,IndentationError,<class 'IndentationError'>,type
+__builtins__,IndexError,<class 'IndexError'>,type
+__builtins__,KeyError,<class 'KeyError'>,type
+__builtins__,ModuleNotFoundError,<class 'ModuleNotFoundError'>,type
+__builtins__,NotImplementedError,<class 'NotImplementedError'>,type
+__builtins__,RecursionError,<class 'RecursionError'>,type
+__builtins__,UnboundLocalError,<class 'UnboundLocalError'>,type
+__builtins__,UnicodeError,<class 'UnicodeError'>,type
+__builtins__,BrokenPipeError,<class 'BrokenPipeError'>,type
+__builtins__,ConnectionAbortedError,<class 'ConnectionAbortedError'>,type
+__builtins__,ConnectionRefusedError,<class 'ConnectionRefusedError'>,type
+__builtins__,ConnectionResetError,<class 'ConnectionResetError'>,type
+__builtins__,TabError,<class 'TabError'>,type
+__builtins__,UnicodeDecodeError,<class 'UnicodeDecodeError'>,type
+__builtins__,UnicodeEncodeError,<class 'UnicodeEncodeError'>,type
+__builtins__,UnicodeTranslateError,<class 'UnicodeTranslateError'>,type
+__builtins__,ExceptionGroup,<class 'ExceptionGroup'>,type
+__builtins__,EnvironmentError,<class 'OSError'>,type
+__builtins__,IOError,<class 'OSError'>,type
+__builtins__,WindowsError,<class 'OSError'>,type
+__builtins__,open,<built-in function open>,builtin_function_or_method
+__builtins__,copyright,"Copyright (c) 2001-2023 Python Software Foundation.
+All Rights Reserved.
+
+Copyright (c) 2000 BeOpen.com.
+All Rights Reserved.
+
+Copyright (c) 1995-2001 Corporation for National Research Initiatives.
+All Rights Reserved.
+
+Copyright (c) 1991-1995 Stichting Mathematisch Centrum, Amsterdam.
+All Rights Reserved.",_Printer
+__builtins__,credits,"    Thanks to CWI, CNRI, BeOpen.com, Zope Corporation and a cast of thousands
+    for supporting Python development.  See www.python.org for more information.",_Printer
+__builtins__,license,See https://www.python.org/psf/license/,_Printer
+__builtins__,help,"Type help() for interactive help, or help(object) for help about object.",_Helper
+__builtins__,execfile,<function execfile at 0x0000020B06F9A3E0>,function
+__builtins__,runfile,<function runfile at 0x0000020B0709B240>,function
+__builtins__,__IPYTHON__,TRUE,bool
+__builtins__,display,<function display at 0x0000020B7CA8B4C0>,function
+__builtins__,get_ipython,<bound method InteractiveShell.get_ipython of <spyder_kernels.console.shell.SpyderShell object at 0x0000020B073030E0>>,method
+,,,
+question_type_map,5,single,str
+question_type_map,6,multi,str
+question_type_map,7,ordinal,str
+question_type_map,8,ordinal,str
+question_type_map,9,single,str
+question_type_map,10,single,str
+question_type_map,11,multi,str
+question_type_map,12,single,str
+question_type_map,13,single,str
+question_type_map,14,likert,str
+question_type_map,15,single,str
+question_type_map,16,multi,str
+question_type_map,17,text,str
+question_type_map,18,multi,str
+question_type_map,19,single,str
+question_type_map,20,single,str
+question_type_map,21,single,str
+question_type_map,22,multi,str
+question_type_map,23,text,str
+question_type_map,24,single,str
+question_type_map,25,text,str
+question_type_map,26,ordinal,str
+question_type_map,27,ordinal,str
+question_type_map,28,text,str
+question_type_map,29,ordinal,str
+question_type_map,30,text,str
+question_type_map,31,text,str
+question_type_map,32,single,str
+question_type_map,33,single,str
+question_type_map,34,text,str
+question_type_map,35,single,str
+question_type_map,36,text,str
+question_type_map,37,text,str
+question_type_map,38,multi,str
+question_type_map,39,single,str
+question_type_map,40,text,str
+question_type_map,41,single,str
+question_type_map,42,text,str
+,,,
+post_14_map,17,15,int
+post_14_map,18,16,int
+post_14_map,19,17,int
+post_14_map,20,18,int
+post_14_map,21,19,int
+post_14_map,22,20,int
+post_14_map,23,21,int
+post_14_map,24,22,int
+post_14_map,25,23,int
+post_14_map,26,24,int
+post_14_map,27,25,int
+post_14_map,28,26,int
+post_14_map,29,27,int
+post_14_map,30,28,int
+post_14_map,31,29,int
+post_14_map,32,29,int
+post_14_map,33,30,int
+post_14_map,34,31,int
+post_14_map,35,32,int
+post_14_map,36,33,int
+post_14_map,37,34,int
+post_14_map,38,35,int
+post_14_map,39,36,int
+post_14_map,40,37,int
+post_14_map,41,38,int
+post_14_map,42,39,int
+post_14_map,43,40,int
+post_14_map,44,41,int
+post_14_map,45,42,int
+,,,
+__warningregistry__,version,3095,int
+,,,
+column_type_map,What is your age group?,single,str
+column_type_map,How would you describe your ethnic or cultural background?(Select all which apply),multi,str
+column_type_map,How would you describe your level of religious observance?,ordinal,str
+column_type_map,What is your approximate monthly personal income (after tax)?,ordinal,str
+column_type_map,Where do you usually shop for modest swimwear?,single,str
+column_type_map,How often do you purchase modest swimwear?,single,str
+column_type_map,When do you usually need modest swimwear?,multi,str
+column_type_map,"If you were to buy modest swimwear today, what’s the most you would pay for a high-quality, durable design?",single,str
+column_type_map,What size do you typically wear when purchasing modest swimwear or clothing?,single,str
+column_type_map,Fit/Sizing,likert,str
+column_type_map,Colour/ Design options,likert,str
+column_type_map,Fabric Quality,likert,str
+column_type_map,Comfort,likert,str
+column_type_map,Coverage/ Covering the awrah,likert,str
+column_type_map,Durability,likert,str
+column_type_map,Swim performance,likert,str
+column_type_map,Affordability,likert,str
+column_type_map,What does modesty/coverage look like to you?,single,str
+column_type_map,What would you expect in terms of material design and aesthetic(visually) from modest swimwear. Please select all which apply.,multi,str
+column_type_map,In reference to the previous question. Why did you select these options?,text,str
+column_type_map,Which material suits you best? (Select 2),multi,str
+column_type_map,Have you ever avoided swimming due to lack of suitable modest swimwear?,single,str
+column_type_map,Do you find the most available sizing e.g. 50-60 or S-L is appropriate and representative of body types?,single,str
+column_type_map,How would you describe your body type?,single,str
+column_type_map,Would you expect any of the following to be available for purchase alongside modest swimwear? (Select all that apply),multi,str
+column_type_map,"In short, how can brands improve their sizing options.",text,str
+column_type_map,"In your opinion, what is the biggest barrier to accessing modest swimwear that suits your needs?",single,str
+column_type_map,Do you think current brands understand the needs of Muslim women regarding modest swimwear? Such as full awrah coverage. Why or why not?,text,str
+column_type_map,I purchase..,ordinal,str
+column_type_map,How often do you wear modest swimwear?,ordinal,str
+column_type_map,Why/why not?,text,str
+column_type_map,Modest swimwear,ordinal,str
+column_type_map,"Everyday wear modest clothing (e.g. thobe,shalwar, thoub, baati, abaya etc..)",ordinal,str
+column_type_map,How does this affect your purchasing,text,str
+column_type_map,How does this affect your choice to purchase from a brand?,text,str
+column_type_map,Do you feel current modest swimwear prioritises fashion trends or modesty values?,single,str
+column_type_map,Have you felt excluded or misrepresented by how modest swimwear is advertised?,single,str
+column_type_map,Have you ever felt alienated or misrepresented by how modest swimwear is advertised or portrayed in the media?,text,str
+column_type_map,Do you feel included in conversations about what modest swimwear should look like or offer?,single,str
+column_type_map,How can brands or researchers involve people like you more in shaping modest swimwear?,text,str
+column_type_map,"Do you feel people try to speak on your lived experience as a Muslim woman? For example your modesty. If yes, how?",text,str
+column_type_map,Who or what influences your decision when choosing modest swimwear? (Multiple Choice- Select all which apply),multi,str
+column_type_map,"In your view, is modest clothing for Muslim women today shaped by any dominant cultural or aesthetic influences?",single,str
+column_type_map,Follow up from previous question: What do you think contributes to these dominant influences on modest clothing?,text,str
+column_type_map,Would you be interested in a brand that incorporates your culture and not just one specific culture?,single,str
+column_type_map,Are there any improvements/ comments/ recommendations that you would like to offer about modest swimwear yet to be addressed?,text,str
+column_type_map,What is your age group?_missing,unknown,str
+column_type_map,How would you describe your ethnic or cultural background?(Select all which apply)_missing,unknown,str
+column_type_map,How would you describe your level of religious observance?_missing,unknown,str
+column_type_map,What is your approximate monthly personal income (after tax)?_missing,unknown,str
+,,,
+ethnicity_counts,"African (e.g. Somali, Nigerian, Sudanese)",27,int
+ethnicity_counts,"West Asian (Gulf, Iraqi, Türkiye, UAE)",13,int
+ethnicity_counts,Balkan,1,int
+ethnicity_counts,Caribbean,4,int
+ethnicity_counts,"Levantine (e.g. Palestinian, Syrian, Lebanese)",10,int
+ethnicity_counts,North African,8,int
+ethnicity_counts,"Southeast/East Asian (e.g. Malaysian, Indonesian)",2,int
+ethnicity_counts,"South Asian (e.g. Pakistani, Indian, Bangladeshi)",45,int
+ethnicity_counts,"White European (e.g. British, Polish, French)",5,int
+ethnicity_counts,Central Asian,3,int
+ethnicity_counts,Mixed,3,int
+,,,
+strictness_map,"Skin fit, but no skin visible (except hands or face)",1,int
+strictness_map,"Loose fit from neck to just below the knees, legs are covered but skin tight.",2,int
+strictness_map,"Loose fit from neck to toe, no visible shape of body.",3,int
+,,,
+semantic_grouping,comfortable,comfort,str
+semantic_grouping,comfy,comfort,str
+semantic_grouping,comfortability,comfort,str
+semantic_grouping,adjustability,adjustable,str
+semantic_grouping,adjusting,adjustable,str
+semantic_grouping,adjust,adjustable,str
+semantic_grouping,practicality,practical,str
+semantic_grouping,coverage,cover,str
+semantic_grouping,covering,cover,str
+semantic_grouping,covered,cover,str
+semantic_grouping,security,secure,str
+semantic_grouping,securely,secure,str
+semantic_grouping,drying,dry,str
+semantic_grouping,dries,dry,str
+semantic_grouping,quickdry,dry,str
+semantic_grouping,quick_dry,dry,str
+semantic_grouping,fastdrying,dry,str
+semantic_grouping,fast_drying,dry,str
+semantic_grouping,lightweight,light,str
+semantic_grouping,lightweighted,light,str
+semantic_grouping,heaviness,heavy,str
+semantic_grouping,heavyweight,heavy,str
+semantic_grouping,fitted,fit,str
+semantic_grouping,fitting,fit,str
+semantic_grouping,safety,safe,str
+semantic_grouping,easily,easy,str
+semantic_grouping,ease,easy,str
+semantic_grouping,usable,use,str
+semantic_grouping,usability,use,str
+semantic_grouping,using,use,str
+semantic_grouping,modesty,modest,str
+semantic_grouping,islam,islamic,str
+,,,
+word_freq,there,3,int
+word_freq,often,7,int
+word_freq,narrative,1,int
+word_freq,muslim,25,int
+word_freq,women,14,int
+word_freq,having,3,int
+word_freq,their,12,int
+word_freq,autonomy,1,int
+word_freq,those,1,int
+word_freq,speaking,1,int
+word_freq,experiences,1,int
+word_freq,people,26,int
+word_freq,like,14,int
+word_freq,they,29,int
+word_freq,understand,6,int
+word_freq,your,3,int
+word_freq,journey,2,int
+word_freq,male,3,int
+word_freq,family,3,int
+word_freq,members,2,int
+word_freq,will,3,int
+word_freq,judge,2,int
+word_freq,tight,2,int
+word_freq,shows,1,int
+word_freq,much,2,int
+word_freq,however,2,int
+word_freq,around,1,int
+word_freq,only,2,int
+word_freq,pools,1,int
+word_freq,that,30,int
+word_freq,swim,3,int
+word_freq,what,16,int
+word_freq,comfortable,2,int
+word_freq,sometimes,5,int
+word_freq,speak,8,int
+word_freq,about,10,int
+word_freq,know,3,int
+word_freq,lives,2,int
+word_freq,even,10,int
+word_freq,never,3,int
+word_freq,lived,2,int
+word_freq,themselves,3,int
+word_freq,make,5,int
+word_freq,assumptions,2,int
+word_freq,things,2,int
+word_freq,hijab,10,int
+word_freq,choices,3,int
+word_freq,freedom,2,int
+word_freq,without,4,int
+word_freq,really,8,int
+word_freq,listening,2,int
+word_freq,impose,2,int
+word_freq,views,2,int
+word_freq,have,10,int
+word_freq,right,3,int
+word_freq,choose,1,int
+word_freq,clothes,5,int
+word_freq,wear,15,int
+word_freq,whatever,1,int
+word_freq,wants,1,int
+word_freq,feels,1,int
+word_freq,though,3,int
+word_freq,shape,3,int
+word_freq,every,1,int
+word_freq,modesty,17,int
+word_freq,through,2,int
+word_freq,most,6,int
+word_freq,online,5,int
+word_freq,influencers,1,int
+word_freq,different,5,int
+word_freq,opinions,2,int
+word_freq,feel,7,int
+word_freq,with,10,int
+word_freq,experience,5,int
+word_freq,woman,4,int
+word_freq,because,8,int
+word_freq,learn,2,int
+word_freq,think,10,int
+word_freq,this,4,int
+word_freq,them,8,int
+word_freq,which,7,int
+word_freq,TRUE,1,int
+word_freq,everyone,4,int
+word_freq,does,4,int
+word_freq,wrong,4,int
+word_freq,down,1,int
+word_freq,raised,1,int
+word_freq,older,2,int
+word_freq,trying,3,int
+word_freq,follow,2,int
+word_freq,allah,4,int
+word_freq,rulings,1,int
+word_freq,creative,1,int
+word_freq,appeal,1,int
+word_freq,both,5,int
+word_freq,look,3,int
+word_freq,typical,1,int
+word_freq,understands,1,int
+word_freq,peoples,1,int
+word_freq,same,1,int
+word_freq,sure,6,int
+word_freq,more,10,int
+word_freq,correct,2,int
+word_freq,voice,1,int
+word_freq,made,1,int
+word_freq,irrelevant,1,int
+word_freq,communities,1,int
+word_freq,come,1,int
+word_freq,across,1,int
+word_freq,catalogue,1,int
+word_freq,models,1,int
+word_freq,wearing,4,int
+word_freq,leotards,1,int
+word_freq,regular,1,int
+word_freq,swimsuit,1,int
+word_freq,attached,1,int
+word_freq,miniskirt,1,int
+word_freq,tights,1,int
+word_freq,when,13,int
+word_freq,searching,1,int
+word_freq,modest,15,int
+word_freq,swimwear,4,int
+word_freq,doesn,3,int
+word_freq,meet,2,int
+word_freq,basic,1,int
+word_freq,requirements,2,int
+word_freq,loose,2,int
+word_freq,fitting,1,int
+word_freq,conceal,1,int
+word_freq,body,3,int
+word_freq,whereas,1,int
+word_freq,brands,1,int
+word_freq,using,1,int
+word_freq,type,2,int
+word_freq,model,1,int
+word_freq,seem,2,int
+word_freq,hair,4,int
+word_freq,covering,4,int
+word_freq,each,2,int
+word_freq,view,2,int
+word_freq,revert,2,int
+word_freq,reverted,1,int
+word_freq,getting,1,int
+word_freq,married,1,int
+word_freq,reason,1,int
+word_freq,dress,8,int
+word_freq,modestly,3,int
+word_freq,impress,1,int
+word_freq,hide,1,int
+word_freq,something,4,int
+word_freq,believe,2,int
+word_freq,business,1,int
+word_freq,talking,2,int
+word_freq,still,2,int
+word_freq,justify,1,int
+word_freq,saying,2,int
+word_freq,time,4,int
+word_freq,need,3,int
+word_freq,actual,1,int
+word_freq,representation,1,int
+word_freq,from,1,int
+word_freq,giving,1,int
+word_freq,FALSE,1,int
+word_freq,arguments,1,int
+word_freq,shoes,1,int
+word_freq,semblance,1,int
+word_freq,empathy,1,int
+word_freq,modern,1,int
+word_freq,version,1,int
+word_freq,very,4,int
+word_freq,supposed,1,int
+word_freq,example,1,int
+word_freq,been,3,int
+word_freq,called,2,int
+word_freq,names,1,int
+word_freq,dressing,2,int
+word_freq,looser,1,int
+word_freq,remain,2,int
+word_freq,covers,1,int
+word_freq,chest,1,int
+word_freq,asking,1,int
+word_freq,niqab,2,int
+word_freq,clothing,2,int
+word_freq,usually,2,int
+word_freq,certain,2,int
+word_freq,subjects,1,int
+word_freq,first,1,int
+word_freq,thing,1,int
+word_freq,gets,1,int
+word_freq,brought,1,int
+word_freq,looks,2,int
+word_freq,always,3,int
+word_freq,fact,1,int
+word_freq,wouldn,1,int
+word_freq,listen,2,int
+word_freq,standard,2,int
+word_freq,unheard,1,int
+word_freq,stages,1,int
+word_freq,islam,1,int
+word_freq,should,11,int
+word_freq,heard,1,int
+word_freq,guided,1,int
+word_freq,unfortunately,1,int
+word_freq,these,1,int
+word_freq,times,3,int
+word_freq,mention,2,int
+word_freq,oppressed,3,int
+word_freq,some,6,int
+word_freq,commented,1,int
+word_freq,ends,1,int
+word_freq,explain,2,int
+word_freq,oppression,3,int
+word_freq,told,2,int
+word_freq,free,1,int
+word_freq,alternatively,1,int
+word_freq,muslims,7,int
+word_freq,comment,5,int
+word_freq,extreme,1,int
+word_freq,seems,1,int
+word_freq,means,2,int
+word_freq,rarely,1,int
+word_freq,friends,1,int
+word_freq,help,1,int
+word_freq,guide,1,int
+word_freq,newly,1,int
+word_freq,close,1,int
+word_freq,maybe,1,int
+word_freq,siblings,2,int
+word_freq,mean,3,int
+word_freq,advice,1,int
+word_freq,anything,1,int
+word_freq,else,1,int
+word_freq,would,5,int
+word_freq,bring,1,int
+word_freq,past,3,int
+word_freq,didn,1,int
+word_freq,difficult,4,int
+word_freq,slowly,1,int
+word_freq,improve,2,int
+word_freq,better,3,int
+word_freq,knowing,2,int
+word_freq,other,2,int
+word_freq,areas,1,int
+word_freq,baby,1,int
+word_freq,steps,1,int
+word_freq,many,3,int
+word_freq,downplay,1,int
+word_freq,taller,1,int
+word_freq,pretty,1,int
+word_freq,trendy,2,int
+word_freq,abayas,5,int
+word_freq,myself,2,int
+word_freq,prefer,2,int
+word_freq,longer,1,int
+word_freq,size,2,int
+word_freq,wider,1,int
+word_freq,task,1,int
+word_freq,finding,1,int
+word_freq,decent,1,int
+word_freq,price,1,int
+word_freq,results,1,int
+word_freq,mental,1,int
+word_freq,breakdowns,1,int
+word_freq,anxiety,1,int
+word_freq,attacks,1,int
+word_freq,especially,3,int
+word_freq,white,1,int
+word_freq,colleagues,1,int
+word_freq,find,1,int
+word_freq,concept,2,int
+word_freq,burkini,1,int
+word_freq,weird,1,int
+word_freq,wouldnt,1,int
+word_freq,others,4,int
+word_freq,dont,4,int
+word_freq,awrah,2,int
+word_freq,just,3,int
+word_freq,talk,1,int
+word_freq,unless,1,int
+word_freq,asked,1,int
+word_freq,hijabi,1,int
+word_freq,fashion,1,int
+word_freq,wearinf,1,int
+word_freq,extremely,1,int
+word_freq,recommend,1,int
+word_freq,incredibly,1,int
+word_freq,immodest,1,int
+word_freq,assuming,1,int
+word_freq,show,1,int
+word_freq,despite,1,int
+word_freq,being,3,int
+word_freq,advertised,1,int
+word_freq,could,1,int
+word_freq,cover,6,int
+word_freq,doesnt,1,int
+word_freq,green,1,int
+word_freq,card,1,int
+word_freq,immodestly,1,int
+word_freq,okay,2,int
+word_freq,neither,1,int
+word_freq,stuff,1,int
+word_freq,tendency,1,int
+word_freq,outside,1,int
+word_freq,within,1,int
+word_freq,community,1,int
+word_freq,project,1,int
+word_freq,narrow,1,int
+word_freq,definitions,1,int
+word_freq,onto,1,int
+word_freq,recognising,1,int
+word_freq,deeply,1,int
+word_freq,personal,2,int
+word_freq,diverse,1,int
+word_freq,dwarfism,1,int
+word_freq,also,1,int
+word_freq,encountered,1,int
+word_freq,diminish,1,int
+word_freq,agency,1,int
+word_freq,overlook,1,int
+word_freq,ability,1,int
+word_freq,informed,1,int
+word_freq,faith,1,int
+word_freq,driven,1,int
+word_freq,question,1,int
+word_freq,whether,1,int
+word_freq,applies,1,int
+word_freq,someone,1,int
+word_freq,standards,1,int
+word_freq,understanding,1,int
+word_freq,context,1,int
+word_freq,missing,1,int
+word_freq,willingness,1,int
+word_freq,fits,1,int
+word_freq,reflects,2,int
+word_freq,beliefs,1,int
+word_freq,cultural,1,int
+word_freq,influences,1,int
+word_freq,navigate,1,int
+word_freq,world,1,int
+word_freq,respecting,1,int
+word_freq,diversity,1,int
+word_freq,creating,1,int
+word_freq,space,1,int
+word_freq,define,2,int
+word_freq,herself,1,int
+word_freq,telling,1,int
+word_freq,ages,1,int
+word_freq,targets,1,int
+word_freq,almost,1,int
+word_freq,mainstream,1,int
+word_freq,media,2,int
+word_freq,feminists,1,int
+word_freq,wanting,2,int
+word_freq,become,2,int
+word_freq,saviours,1,int
+word_freq,turn,1,int
+word_freq,dictation,1,int
+word_freq,actually,1,int
+word_freq,realise,1,int
+word_freq,implications,1,int
+word_freq,awkward,1,int
+word_freq,stares,1,int
+word_freq,give,1,int
+word_freq,start,1,int
+word_freq,tell,3,int
+word_freq,shouldn,1,int
+word_freq,burkinis,1,int
+word_freq,fine,1,int
+word_freq,aren,3,int
+word_freq,take,1,int
+word_freq,ethnicities,1,int
+word_freq,cultures,1,int
+word_freq,into,1,int
+word_freq,account,1,int
+word_freq,definitely,1,int
+word_freq,niqabi,1,int
+word_freq,notice,1,int
+word_freq,entitled,1,int
+word_freq,explained,1,int
+word_freq,defended,1,int
+word_freq,judged,1,int
+word_freq,choice,3,int
+word_freq,forced,1,int
+word_freq,uneducated,1,int
+word_freq,reality,1,int
+word_freq,chosen,1,int
+word_freq,consciously,1,int
+word_freq,spiritually,1,int
+word_freq,assume,1,int
+word_freq,must,1,int
+word_freq,restricted,1,int
+word_freq,truth,1,int
+word_freq,gives,2,int
+word_freq,dignity,1,int
+word_freq,confidence,1,int
+word_freq,frustrating,1,int
+word_freq,lens,1,int
+word_freq,mine,1,int
+word_freq,expectations,1,int
+word_freq,judgement,1,int
+word_freq,overwhelming,1,int
+word_freq,commenting,1,int
+word_freq,trousers,1,int
+word_freq,becomes,1,int
+word_freq,topic,1,int
+word_freq,discussed,1,int
+word_freq,covered,4,int
+word_freq,hypocritical,1,int
+word_freq,liberal,1,int
+word_freq,crowd,1,int
+word_freq,draw,1,int
+word_freq,lines,1,int
+word_freq,acceptable,2,int
+word_freq,radio,1,int
+word_freq,public,1,int
+word_freq,husbands,1,int
+word_freq,force,1,int
+word_freq,inhumane,1,int
+word_freq,fully,1,int
+word_freq,beach,2,int
+word_freq,alhamdullilah,1,int
+word_freq,completely,1,int
+word_freq,wasn,1,int
+word_freq,mostly,1,int
+word_freq,passive,1,int
+word_freq,aggressive,1,int
+word_freq,comments,2,int
+word_freq,insinuations,1,int
+word_freq,religion,1,int
+word_freq,oppresses,1,int
+word_freq,fail,1,int
+word_freq,rules,1,int
+word_freq,given,1,int
+word_freq,protect,1,int
+word_freq,benefit,1,int
+word_freq,influence,1,int
+word_freq,anyone,1,int
+word_freq,change,2,int
+word_freq,seeing,1,int
+word_freq,rather,2,int
+word_freq,than,2,int
+word_freq,options,1,int
+word_freq,enough,2,int
+word_freq,western,3,int
+word_freq,islamic,1,int
+word_freq,situation,1,int
+word_freq,behalf,1,int
+word_freq,want,1,int
+word_freq,learning,1,int
+word_freq,process,1,int
+word_freq,while,1,int
+word_freq,grow,1,int
+word_freq,wonder,1,int
+word_freq,point,1,int
+word_freq,perfect,1,int
+word_freq,person,2,int
+word_freq,commits,1,int
+word_freq,commit,1,int
+word_freq,efforts,1,int
+word_freq,pointless,1,int
+word_freq,seen,2,int
+word_freq,regarding,1,int
+word_freq,over,1,int
+word_freq,normal,1,int
+word_freq,religious,1,int
+word_freq,implying,1,int
+word_freq,ways,1,int
+word_freq,swimsuits,1,int
+word_freq,lower,1,int
+word_freq,impression,1,int
+word_freq,perceived,1,int
+word_freq,looked,1,int
+word_freq,westernised,1,int
+word_freq,drowns,1,int
+word_freq,features,1,int
+word_freq,differently,1,int
+word_freq,sexualised,1,int
+word_freq,intimidating,1,int
+word_freq,scary,1,int
+word_freq,quiet,1,int
+word_freq,subhanallah,1,int
+word_freq,willing,1,int
+word_freq,mind,1,int
+word_freq,part,1,int
+word_freq,social,1,int
+word_freq,opinion,1,int
+word_freq,tend,2,int
+word_freq,specifically,1,int
+word_freq,musljms,1,int
+word_freq,judgemental,1,int
+word_freq,either,1,int
+word_freq,interpretation,1,int
+word_freq,dependent,1,int
+word_freq,individual,1,int
+word_freq,sister,1,int
+word_freq,sees,1,int
+word_freq,modelled,1,int
+word_freq,upbringing,1,int
+word_freq,environment,1,int
+word_freq,companies,1,int
+word_freq,main,1,int
+word_freq,stream,1,int
+word_freq,commercially,1,int
+word_freq,successful,1,int
+word_freq,design,1,int
+word_freq,garments,1,int
+word_freq,fashionable,1,int
+word_freq,consumer,1,int
+word_freq,figure,1,int
+word_freq,hugging,1,int
+,,,
+meaningful_words,often,7,int
+meaningful_words,narrative,1,int
+meaningful_words,muslim,25,int
+meaningful_words,women,14,int
+meaningful_words,having,3,int
+meaningful_words,autonomy,1,int
+meaningful_words,those,1,int
+meaningful_words,speaking,1,int
+meaningful_words,experiences,1,int
+meaningful_words,people,26,int
+meaningful_words,like,14,int
+meaningful_words,understand,6,int
+meaningful_words,your,3,int
+meaningful_words,journey,2,int
+meaningful_words,male,3,int
+meaningful_words,family,3,int
+meaningful_words,members,2,int
+meaningful_words,will,3,int
+meaningful_words,judge,2,int
+meaningful_words,tight,2,int
+meaningful_words,shows,1,int
+meaningful_words,much,2,int
+meaningful_words,however,2,int
+meaningful_words,around,1,int
+meaningful_words,only,2,int
+meaningful_words,pools,1,int
+meaningful_words,swim,3,int
+meaningful_words,comfortable,2,int
+meaningful_words,sometimes,5,int
+meaningful_words,speak,8,int
+meaningful_words,know,3,int
+meaningful_words,lives,2,int
+meaningful_words,even,10,int
+meaningful_words,never,3,int
+meaningful_words,lived,2,int
+meaningful_words,themselves,3,int
+meaningful_words,make,5,int
+meaningful_words,assumptions,2,int
+meaningful_words,things,2,int
+meaningful_words,hijab,10,int
+meaningful_words,choices,3,int
+meaningful_words,freedom,2,int
+meaningful_words,without,4,int
+meaningful_words,really,8,int
+meaningful_words,listening,2,int
+meaningful_words,impose,2,int
+meaningful_words,views,2,int
+meaningful_words,right,3,int
+meaningful_words,choose,1,int
+meaningful_words,clothes,5,int
+meaningful_words,wear,15,int
+meaningful_words,whatever,1,int
+meaningful_words,wants,1,int
+meaningful_words,feels,1,int
+meaningful_words,though,3,int
+meaningful_words,shape,3,int
+meaningful_words,every,1,int
+meaningful_words,modesty,17,int
+meaningful_words,through,2,int
+meaningful_words,most,6,int
+meaningful_words,online,5,int
+meaningful_words,influencers,1,int
+meaningful_words,different,5,int
+meaningful_words,opinions,2,int
+meaningful_words,feel,7,int
+meaningful_words,experience,5,int
+meaningful_words,woman,4,int
+meaningful_words,learn,2,int
+meaningful_words,think,10,int
+meaningful_words,them,8,int
+meaningful_words,which,7,int
+meaningful_words,TRUE,1,int
+meaningful_words,everyone,4,int
+meaningful_words,does,4,int
+meaningful_words,wrong,4,int
+meaningful_words,down,1,int
+meaningful_words,raised,1,int
+meaningful_words,older,2,int
+meaningful_words,trying,3,int
+meaningful_words,follow,2,int
+meaningful_words,allah,4,int
+meaningful_words,rulings,1,int
+meaningful_words,creative,1,int
+meaningful_words,appeal,1,int
+meaningful_words,both,5,int
+meaningful_words,look,3,int
+meaningful_words,typical,1,int
+meaningful_words,understands,1,int
+meaningful_words,peoples,1,int
+meaningful_words,same,1,int
+meaningful_words,sure,6,int
+meaningful_words,more,10,int
+meaningful_words,correct,2,int
+meaningful_words,voice,1,int
+meaningful_words,made,1,int
+meaningful_words,irrelevant,1,int
+meaningful_words,communities,1,int
+meaningful_words,come,1,int
+meaningful_words,across,1,int
+meaningful_words,catalogue,1,int
+meaningful_words,models,1,int
+meaningful_words,wearing,4,int
+meaningful_words,leotards,1,int
+meaningful_words,regular,1,int
+meaningful_words,swimsuit,1,int
+meaningful_words,attached,1,int
+meaningful_words,miniskirt,1,int
+meaningful_words,tights,1,int
+meaningful_words,searching,1,int
+meaningful_words,modest,15,int
+meaningful_words,swimwear,4,int
+meaningful_words,doesn,3,int
+meaningful_words,meet,2,int
+meaningful_words,basic,1,int
+meaningful_words,requirements,2,int
+meaningful_words,loose,2,int
+meaningful_words,fitting,1,int
+meaningful_words,conceal,1,int
+meaningful_words,body,3,int
+meaningful_words,whereas,1,int
+meaningful_words,brands,1,int
+meaningful_words,using,1,int
+meaningful_words,type,2,int
+meaningful_words,model,1,int
+meaningful_words,seem,2,int
+meaningful_words,hair,4,int
+meaningful_words,covering,4,int
+meaningful_words,each,2,int
+meaningful_words,view,2,int
+meaningful_words,revert,2,int
+meaningful_words,reverted,1,int
+meaningful_words,getting,1,int
+meaningful_words,married,1,int
+meaningful_words,reason,1,int
+meaningful_words,dress,8,int
+meaningful_words,modestly,3,int
+meaningful_words,impress,1,int
+meaningful_words,hide,1,int
+meaningful_words,something,4,int
+meaningful_words,believe,2,int
+meaningful_words,business,1,int
+meaningful_words,talking,2,int
+meaningful_words,still,2,int
+meaningful_words,justify,1,int
+meaningful_words,saying,2,int
+meaningful_words,time,4,int
+meaningful_words,need,3,int
+meaningful_words,actual,1,int
+meaningful_words,representation,1,int
+meaningful_words,giving,1,int
+meaningful_words,FALSE,1,int
+meaningful_words,arguments,1,int
+meaningful_words,shoes,1,int
+meaningful_words,semblance,1,int
+meaningful_words,empathy,1,int
+meaningful_words,modern,1,int
+meaningful_words,version,1,int
+meaningful_words,very,4,int
+meaningful_words,supposed,1,int
+meaningful_words,example,1,int
+meaningful_words,been,3,int
+meaningful_words,called,2,int
+meaningful_words,names,1,int
+meaningful_words,dressing,2,int
+meaningful_words,looser,1,int
+meaningful_words,remain,2,int
+meaningful_words,covers,1,int
+meaningful_words,chest,1,int
+meaningful_words,asking,1,int
+meaningful_words,niqab,2,int
+meaningful_words,clothing,2,int
+meaningful_words,usually,2,int
+meaningful_words,certain,2,int
+meaningful_words,subjects,1,int
+meaningful_words,first,1,int
+meaningful_words,thing,1,int
+meaningful_words,gets,1,int
+meaningful_words,brought,1,int
+meaningful_words,looks,2,int
+meaningful_words,always,3,int
+meaningful_words,fact,1,int
+meaningful_words,wouldn,1,int
+meaningful_words,listen,2,int
+meaningful_words,standard,2,int
+meaningful_words,unheard,1,int
+meaningful_words,stages,1,int
+meaningful_words,islam,1,int
+meaningful_words,should,11,int
+meaningful_words,heard,1,int
+meaningful_words,guided,1,int
+meaningful_words,unfortunately,1,int
+meaningful_words,these,1,int
+meaningful_words,times,3,int
+meaningful_words,mention,2,int
+meaningful_words,oppressed,3,int
+meaningful_words,some,6,int
+meaningful_words,commented,1,int
+meaningful_words,ends,1,int
+meaningful_words,explain,2,int
+meaningful_words,oppression,3,int
+meaningful_words,told,2,int
+meaningful_words,free,1,int
+meaningful_words,alternatively,1,int
+meaningful_words,muslims,7,int
+meaningful_words,comment,5,int
+meaningful_words,extreme,1,int
+meaningful_words,seems,1,int
+meaningful_words,means,2,int
+meaningful_words,rarely,1,int
+meaningful_words,friends,1,int
+meaningful_words,help,1,int
+meaningful_words,guide,1,int
+meaningful_words,newly,1,int
+meaningful_words,close,1,int
+meaningful_words,maybe,1,int
+meaningful_words,siblings,2,int
+meaningful_words,mean,3,int
+meaningful_words,advice,1,int
+meaningful_words,anything,1,int
+meaningful_words,else,1,int
+meaningful_words,would,5,int
+meaningful_words,bring,1,int
+meaningful_words,past,3,int
+meaningful_words,didn,1,int
+meaningful_words,difficult,4,int
+meaningful_words,slowly,1,int
+meaningful_words,improve,2,int
+meaningful_words,better,3,int
+meaningful_words,knowing,2,int
+meaningful_words,other,2,int
+meaningful_words,areas,1,int
+meaningful_words,baby,1,int
+meaningful_words,steps,1,int
+meaningful_words,many,3,int
+meaningful_words,downplay,1,int
+meaningful_words,taller,1,int
+meaningful_words,pretty,1,int
+meaningful_words,trendy,2,int
+meaningful_words,abayas,5,int
+meaningful_words,myself,2,int
+meaningful_words,prefer,2,int
+meaningful_words,longer,1,int
+meaningful_words,size,2,int
+meaningful_words,wider,1,int
+meaningful_words,task,1,int
+meaningful_words,finding,1,int
+meaningful_words,decent,1,int
+meaningful_words,price,1,int
+meaningful_words,results,1,int
+meaningful_words,mental,1,int
+meaningful_words,breakdowns,1,int
+meaningful_words,anxiety,1,int
+meaningful_words,attacks,1,int
+meaningful_words,especially,3,int
+meaningful_words,white,1,int
+meaningful_words,colleagues,1,int
+meaningful_words,find,1,int
+meaningful_words,concept,2,int
+meaningful_words,burkini,1,int
+meaningful_words,weird,1,int
+meaningful_words,wouldnt,1,int
+meaningful_words,others,4,int
+meaningful_words,dont,4,int
+meaningful_words,awrah,2,int
+meaningful_words,just,3,int
+meaningful_words,talk,1,int
+meaningful_words,unless,1,int
+meaningful_words,asked,1,int
+meaningful_words,hijabi,1,int
+meaningful_words,fashion,1,int
+meaningful_words,wearinf,1,int
+meaningful_words,extremely,1,int
+meaningful_words,recommend,1,int
+meaningful_words,incredibly,1,int
+meaningful_words,immodest,1,int
+meaningful_words,assuming,1,int
+meaningful_words,show,1,int
+meaningful_words,despite,1,int
+meaningful_words,being,3,int
+meaningful_words,advertised,1,int
+meaningful_words,could,1,int
+meaningful_words,cover,6,int
+meaningful_words,doesnt,1,int
+meaningful_words,green,1,int
+meaningful_words,card,1,int
+meaningful_words,immodestly,1,int
+meaningful_words,okay,2,int
+meaningful_words,neither,1,int
+meaningful_words,stuff,1,int
+meaningful_words,tendency,1,int
+meaningful_words,outside,1,int
+meaningful_words,within,1,int
+meaningful_words,community,1,int
+meaningful_words,project,1,int
+meaningful_words,narrow,1,int
+meaningful_words,definitions,1,int
+meaningful_words,onto,1,int
+meaningful_words,recognising,1,int
+meaningful_words,deeply,1,int
+meaningful_words,personal,2,int
+meaningful_words,diverse,1,int
+meaningful_words,dwarfism,1,int
+meaningful_words,also,1,int
+meaningful_words,encountered,1,int
+meaningful_words,diminish,1,int
+meaningful_words,agency,1,int
+meaningful_words,overlook,1,int
+meaningful_words,ability,1,int
+meaningful_words,informed,1,int
+meaningful_words,faith,1,int
+meaningful_words,driven,1,int
+meaningful_words,question,1,int
+meaningful_words,whether,1,int
+meaningful_words,applies,1,int
+meaningful_words,someone,1,int
+meaningful_words,standards,1,int
+meaningful_words,understanding,1,int
+meaningful_words,context,1,int
+meaningful_words,missing,1,int
+meaningful_words,willingness,1,int
+meaningful_words,fits,1,int
+meaningful_words,reflects,2,int
+meaningful_words,beliefs,1,int
+meaningful_words,cultural,1,int
+meaningful_words,influences,1,int
+meaningful_words,navigate,1,int
+meaningful_words,world,1,int
+meaningful_words,respecting,1,int
+meaningful_words,diversity,1,int
+meaningful_words,creating,1,int
+meaningful_words,space,1,int
+meaningful_words,define,2,int
+meaningful_words,herself,1,int
+meaningful_words,telling,1,int
+meaningful_words,ages,1,int
+meaningful_words,targets,1,int
+meaningful_words,almost,1,int
+meaningful_words,mainstream,1,int
+meaningful_words,media,2,int
+meaningful_words,feminists,1,int
+meaningful_words,wanting,2,int
+meaningful_words,become,2,int
+meaningful_words,saviours,1,int
+meaningful_words,turn,1,int
+meaningful_words,dictation,1,int
+meaningful_words,actually,1,int
+meaningful_words,realise,1,int
+meaningful_words,implications,1,int
+meaningful_words,awkward,1,int
+meaningful_words,stares,1,int
+meaningful_words,give,1,int
+meaningful_words,start,1,int
+meaningful_words,tell,3,int
+meaningful_words,shouldn,1,int
+meaningful_words,burkinis,1,int
+meaningful_words,fine,1,int
+meaningful_words,aren,3,int
+meaningful_words,take,1,int
+meaningful_words,ethnicities,1,int
+meaningful_words,cultures,1,int
+meaningful_words,into,1,int
+meaningful_words,account,1,int
+meaningful_words,definitely,1,int
+meaningful_words,niqabi,1,int
+meaningful_words,notice,1,int
+meaningful_words,entitled,1,int
+meaningful_words,explained,1,int
+meaningful_words,defended,1,int
+meaningful_words,judged,1,int
+meaningful_words,choice,3,int
+meaningful_words,forced,1,int
+meaningful_words,uneducated,1,int
+meaningful_words,reality,1,int
+meaningful_words,chosen,1,int
+meaningful_words,consciously,1,int
+meaningful_words,spiritually,1,int
+meaningful_words,assume,1,int
+meaningful_words,must,1,int
+meaningful_words,restricted,1,int
+meaningful_words,truth,1,int
+meaningful_words,gives,2,int
+meaningful_words,dignity,1,int
+meaningful_words,confidence,1,int
+meaningful_words,frustrating,1,int
+meaningful_words,lens,1,int
+meaningful_words,mine,1,int
+meaningful_words,expectations,1,int
+meaningful_words,judgement,1,int
+meaningful_words,overwhelming,1,int
+meaningful_words,commenting,1,int
+meaningful_words,trousers,1,int
+meaningful_words,becomes,1,int
+meaningful_words,topic,1,int
+meaningful_words,discussed,1,int
+meaningful_words,covered,4,int
+meaningful_words,hypocritical,1,int
+meaningful_words,liberal,1,int
+meaningful_words,crowd,1,int
+meaningful_words,draw,1,int
+meaningful_words,lines,1,int
+meaningful_words,acceptable,2,int
+meaningful_words,radio,1,int
+meaningful_words,public,1,int
+meaningful_words,husbands,1,int
+meaningful_words,force,1,int
+meaningful_words,inhumane,1,int
+meaningful_words,fully,1,int
+meaningful_words,beach,2,int
+meaningful_words,alhamdullilah,1,int
+meaningful_words,completely,1,int
+meaningful_words,wasn,1,int
+meaningful_words,mostly,1,int
+meaningful_words,passive,1,int
+meaningful_words,aggressive,1,int
+meaningful_words,comments,2,int
+meaningful_words,insinuations,1,int
+meaningful_words,religion,1,int
+meaningful_words,oppresses,1,int
+meaningful_words,fail,1,int
+meaningful_words,rules,1,int
+meaningful_words,given,1,int
+meaningful_words,protect,1,int
+meaningful_words,benefit,1,int
+meaningful_words,influence,1,int
+meaningful_words,anyone,1,int
+meaningful_words,change,2,int
+meaningful_words,seeing,1,int
+meaningful_words,rather,2,int
+meaningful_words,than,2,int
+meaningful_words,options,1,int
+meaningful_words,enough,2,int
+meaningful_words,western,3,int
+meaningful_words,islamic,1,int
+meaningful_words,situation,1,int
+meaningful_words,behalf,1,int
+meaningful_words,want,1,int
+meaningful_words,learning,1,int
+meaningful_words,process,1,int
+meaningful_words,while,1,int
+meaningful_words,grow,1,int
+meaningful_words,wonder,1,int
+meaningful_words,point,1,int
+meaningful_words,perfect,1,int
+meaningful_words,person,2,int
+meaningful_words,commits,1,int
+meaningful_words,commit,1,int
+meaningful_words,efforts,1,int
+meaningful_words,pointless,1,int
+meaningful_words,seen,2,int
+meaningful_words,regarding,1,int
+meaningful_words,over,1,int
+meaningful_words,normal,1,int
+meaningful_words,religious,1,int
+meaningful_words,implying,1,int
+meaningful_words,ways,1,int
+meaningful_words,swimsuits,1,int
+meaningful_words,lower,1,int
+meaningful_words,impression,1,int
+meaningful_words,perceived,1,int
+meaningful_words,looked,1,int
+meaningful_words,westernised,1,int
+meaningful_words,drowns,1,int
+meaningful_words,features,1,int
+meaningful_words,differently,1,int
+meaningful_words,sexualised,1,int
+meaningful_words,intimidating,1,int
+meaningful_words,scary,1,int
+meaningful_words,quiet,1,int
+meaningful_words,subhanallah,1,int
+meaningful_words,willing,1,int
+meaningful_words,mind,1,int
+meaningful_words,part,1,int
+meaningful_words,social,1,int
+meaningful_words,opinion,1,int
+meaningful_words,tend,2,int
+meaningful_words,specifically,1,int
+meaningful_words,musljms,1,int
+meaningful_words,judgemental,1,int
+meaningful_words,either,1,int
+meaningful_words,interpretation,1,int
+meaningful_words,dependent,1,int
+meaningful_words,individual,1,int
+meaningful_words,sister,1,int
+meaningful_words,sees,1,int
+meaningful_words,modelled,1,int
+meaningful_words,upbringing,1,int
+meaningful_words,environment,1,int
+meaningful_words,companies,1,int
+meaningful_words,main,1,int
+meaningful_words,stream,1,int
+meaningful_words,commercially,1,int
+meaningful_words,successful,1,int
+meaningful_words,design,1,int
+meaningful_words,garments,1,int
+meaningful_words,fashionable,1,int
+meaningful_words,consumer,1,int
+meaningful_words,figure,1,int
+meaningful_words,hugging,1,int
+,,,
+themes,price_affordability,"['price', 'cost', 'expensive', 'affordable', 'money']",list
+themes,sizing_fit,"['size', 'sizing', 'fit', 'petite', 'body', 'shape']",list
+themes,availability_access,"['available', 'availability', 'access', 'online', 'stores']",list
+themes,modesty_coverage,"['modest', 'modesty', 'coverage', 'awrah', 'covering']",list
+,,,
+theme_counts,price_affordability,30,int
+theme_counts,sizing_fit,15,int
+theme_counts,availability_access,9,int
+theme_counts,modesty_coverage,30,int
+,,,
+theme_examples,size_range,"['More variety of designs like a 53 or 55', 'Add more sizes']",list
+theme_examples,fit_accuracy,['Give accurate sizing '],list
+theme_examples,inclusivity,"['a wide scale of sizing to make sure it is inclusive and so that you can size up or down if needed fo...', 'Being more inclusive ']",list
+theme_examples,size_guide,"['make half sizes!! not all women have the same measurements, and a lot of the times things will eithe...']",list
+theme_examples,customization,"['For them to recommend which size to get depending on the usual size you wear. For example if you usu...', 'They can be more aware of different body types and how one size does not fit all - use different str...']",list
+,,,
+themes_sorted,price_affordability,30,int
+themes_sorted,modesty_coverage,30,int
+themes_sorted,sizing_fit,15,int
+themes_sorted,availability_access,9,int
+,,,
+design_categories,MATERIAL_PREFERENCES,"{'q_key': 'Q18', 'title': 'Which material suits you best? (Select 2)', 'plot_title': 'Preferred Material Types for Modest Swimwear', 'category': 'Materials'}",nested_dict
+design_categories,DESIGN_FEATURES,"{'q_key': 'Q16', 'title': 'What would you expect in terms of material design and aesthetic(visually) from modest swimwear. Please select all which apply.', 'plot_title': 'Most Desired Design Features in Modest Swimwear', 'category': 'Design Elements'}",nested_dict
+design_categories,COMPLEMENTARY_ITEMS,"{'q_key': 'Q22', 'title': 'Would you expect any of the following to be available for purchase alongside modest swimwear? (Select all that apply)', 'plot_title': 'Expected Complementary Items with Modest Swimwear', 'category': 'Accessories'}",nested_dict
+,,,
+design_results,MATERIAL_PREFERENCES,"{'data':                                                Choice  Count
+7   Thin fabric for hot climates;Thick fabric rega...      1
+8   Thick fabric regardless of region;Thin fabric ...      1
+10  Thick fabric for cold regions;Thin fabric rega...      1
+6   Thick fabric for cold regions;Thick fabric reg...      2
+9   Thin fabric regardless of region;Thick fabric ...      2
+11  Thick fabric regardless of region;Thin fabric ...      3
+2   Thin fabric regardless of region;Thick fabric ...      5
+5   Thick fabric regardless of region;Thick fabric...      5
+4   Thick fabric for cold regions;Thin fabric for ...      7
+3   Thin fabric regardless of region;Thin fabric f...     15
+0   Thin fabric for hot climates;Thin fabric regar...     20
+1   Thin fabric for hot climates;Thick fabric for ...     39, 'category': 'Materials', 'plot_title': 'Preferred Material Types for Modest Swimwear'}",nested_dict
+design_results,DESIGN_FEATURES,"{'data':                                                Choice  Count
+11  fast-drying material;Eco-friendly or ethical p...      2
+23  Built-in hijab or head cover;Adjustable fit (d...      3
+1         fast-drying material;Sleek/athletic design;      3
+17   fast-drying material;Adjustable fit (drawstrings      4
+19                  Sleek/athletic design;Lightweight      4
+2   fast-drying material;Loose-fitting from neck t...      4
+3            Built-in hijab or head cover;Lightweight      5
+7   Loose-fitting from neck to toe covering awrah;...      6
+10  Built-in hijab or head cover;Loose-fitting fro...      8
+9                                           elastic);     15
+8                                             zippers     16
+0                                         Lightweight     16
+6   Loose-fitting from neck to toe covering awrah;...     21
+5   Loose-fitting from neck to toe covering awrah;...     25
+4                               fast-drying material;     30, 'category': 'Design Elements', 'plot_title': 'Most Desired Design Features in Modest Swimwear'}",nested_dict
+design_results,COMPLEMENTARY_ITEMS,"{'data':                                               Choice  Count
+4                I don’t expect any additional items      5
+6  I prefer to mix and match items from different...      5
+5                              A water-durable hijab     18
+3     A matching or coordinating open abaya/cover-up     26
+0               Swimwear sold as a complete set (top     48
+1                                             bottom     48
+2                                             hijab)     48, 'category': 'Accessories', 'plot_title': 'Expected Complementary Items with Modest Swimwear'}",nested_dict
+,,,
+design_participation,Materials,"{'participants': 101, 'participation_rate': 98.05825242718447}",nested_dict
+design_participation,Design Elements,"{'participants': 102, 'participation_rate': 99.02912621359224}",nested_dict
+design_participation,Accessories,"{'participants': 102, 'participation_rate': 99.02912621359224}",nested_dict
+,,,
+category_info,q_key,Q22,str
+category_info,title,Would you expect any of the following to be available for purchase alongside modest swimwear? (Select all that apply),str
+category_info,plot_title,Expected Complementary Items with Modest Swimwear,str
+category_info,category,Accessories,str
+,,,
+stats,participants,102,int
+stats,participation_rate,99.02912621,float
+,,,
+top_preferences,Materials,"{'preference': 'Thin fabric for hot climates;Thick fabric for cold regions;', 'count': 39, 'percentage': 38.613861386138616}",nested_dict
+top_preferences,Design Elements,"{'preference': 'fast-drying material;', 'count': 30, 'percentage': 29.411764705882355}",nested_dict
+top_preferences,Accessories,"{'preference': 'Swimwear sold as a complete set (top', 'count': 48, 'percentage': 47.05882352941176}",nested_dict
+,,,
+result,data,"                                              Choice  Count
+4                I don’t expect any additional items      5
+6  I prefer to mix and match items from different...      5
+5                              A water-durable hijab     18
+3     A matching or coordinating open abaya/cover-up     26
+0               Swimwear sold as a complete set (top     48
+1                                             bottom     48
+2                                             hijab)     48",DataFrame
+result,category,Accessories,str
+result,plot_title,Expected Complementary Items with Modest Swimwear,str
+,,,
+pref,preference,Swimwear sold as a complete set (top,str
+pref,count,48,int64
+pref,percentage,47.05882353,float64
+,,,
+color_map,Accessories,"(0.9677975592919913, 0.44127456009157356, 0.5358103155058701)",tuple
+color_map,Materials,"(0.3126890019504329, 0.6928754610296064, 0.1923704830330379)",tuple
+color_map,Design Elements,"(0.23299120924703914, 0.639586552066035, 0.9260706093977744)",tuple
+,,,
+term_freq,petite,8,int
+term_freq,friendly,1,int
+term_freq,available,6,int
+term_freq,height,3,int
+term_freq,wide,1,int
+term_freq,scale,1,int
+term_freq,sizing,9,int
+term_freq,sure,4,int
+term_freq,inclusive,7,int
+term_freq,size,19,int
+term_freq,needed,1,int
+term_freq,comfortable,2,int
+term_freq,fit,12,int
+term_freq,long,3,int
+term_freq,flowing,1,int
+term_freq,covering,3,int
+term_freq,variety,2,int
+term_freq,design,2,int
+term_freq,add,1,int
+term_freq,sizes,24,int
+term_freq,trying,1,int
+term_freq,product,1,int
+term_freq,multiple,1,int
+term_freq,people,10,int
+term_freq,example,2,int
+term_freq,see,2,int
+term_freq,differently,1,int
+term_freq,everyone,1,int
+term_freq,clothes,3,int
+term_freq,not_just,2,int
+term_freq,plus,8,int
+term_freq,accommodate,1,int
+term_freq,larger,7,int
+term_freq,provide,3,int
+term_freq,range,8,int
+term_freq,maybe,6,int
+term_freq,options,4,int
+term_freq,etc,1,int
+term_freq,flexibility,1,int
+term_freq,give,2,int
+term_freq,possible,1,int
+term_freq,tall,8,int
+term_freq,girl,3,int
+term_freq,slim,4,int
+term_freq,skinny,2,int
+term_freq,longer,5,int
+term_freq,trouser,2,int
+term_freq,burkinis,1,int
+term_freq,short,2,int
+term_freq,leading,1,int
+term_freq,ankle,2,int
+term_freq,exposed,1,int
+term_freq,not_good,1,int
+term_freq,increasing,1,int
+term_freq,woman,13,int
+term_freq,current,1,int
+term_freq,not_cater,1,int
+term_freq,not_cover,1,int
+term_freq,awrah,1,int
+term_freq,not_supposed,1,int
+term_freq,fitting,2,int
+term_freq,skin,1,int
+term_freq,tight,4,int
+term_freq,clothing,4,int
+term_freq,not_swim,1,int
+term_freq,anymore,1,int
+term_freq,safely,1,int
+term_freq,loose,8,int
+term_freq,selling,2,int
+term_freq,item,1,int
+term_freq,separately,2,int
+term_freq,due,1,int
+term_freq,smaller,1,int
+term_freq,top,7,int
+term_freq,bottom,7,int
+term_freq,half,3,int
+term_freq,need,2,int
+term_freq,say,1,int
+term_freq,intended,1,int
+term_freq,issue,1,int
+term_freq,making,3,int
+term_freq,adapted,1,int
+term_freq,body,13,int
+term_freq,type,3,int
+term_freq,improving,1,int
+term_freq,elasticity,1,int
+term_freq,large,2,int
+term_freq,suit,2,int
+term_freq,different,10,int
+term_freq,types,5,int
+term_freq,may,1,int
+term_freq,not_width,1,int
+term_freq,hip,1,int
+term_freq,chest,2,int
+term_freq,take,2,int
+term_freq,consideration,2,int
+term_freq,every,2,int
+term_freq,oversized,1,int
+term_freq,not_like,1,int
+term_freq,look,4,int
+term_freq,using,1,int
+term_freq,model,4,int
+term_freq,realistic,1,int
+term_freq,not_all,3,int
+term_freq,small,3,int
+term_freq,struggle,3,int
+term_freq,typically,2,int
+term_freq,finding,2,int
+term_freq,since,1,int
+term_freq,almost,1,int
+term_freq,always,2,int
+term_freq,however,1,int
+term_freq,ensuring,1,int
+term_freq,not_tight,1,int
+term_freq,giving,2,int
+term_freq,broader,2,int
+term_freq,less,2,int
+term_freq,skintight,1,int
+term_freq,stretchy,1,int
+term_freq,catering,2,int
+term_freq,common,1,int
+term_freq,consider,2,int
+term_freq,shorter,3,int
+term_freq,yet,2,int
+term_freq,rounder,1,int
+term_freq,taller,2,int
+term_freq,skinnier,1,int
+term_freq,find,5,int
+term_freq,hard,1,int
+term_freq,burkini,2,int
+term_freq,never,2,int
+term_freq,recommend,3,int
+term_freq,depending,3,int
+term_freq,usual,1,int
+term_freq,usually,2,int
+term_freq,not_rlly,1,int
+term_freq,show,1,int
+term_freq,photo,1,int
+term_freq,ensure,1,int
+term_freq,full,1,int
+term_freq,coverage,1,int
+term_freq,make,1,int
+term_freq,easier,1,int
+term_freq,customer,2,int
+term_freq,freedom,1,int
+term_freq,chose,1,int
+term_freq,prevents,1,int
+term_freq,ppl,1,int
+term_freq,purchasing,1,int
+term_freq,returning,1,int
+term_freq,bit,2,int
+term_freq,wider,2,int
+term_freq,difficult,1,int
+term_freq,cover,2,int
+term_freq,reach,1,int
+term_freq,wrist,1,int
+term_freq,accurate,1,int
+term_freq,aware,1,int
+term_freq,not_fit,1,int
+term_freq,use,2,int
+term_freq,strategy,1,int
+term_freq,increase,1,int
+term_freq,inclusivity,1,int
+term_freq,drawstring,1,int
+term_freq,zip,1,int
+term_freq,area,2,int
+term_freq,adjustable,2,int
+term_freq,skirt,1,int
+term_freq,made,1,int
+term_freq,tied,1,int
+term_freq,around,1,int
+term_freq,waist,1,int
+term_freq,preference,1,int
+term_freq,light,1,int
+term_freq,wait,1,int
+term_freq,thicker,1,int
+term_freq,figure,2,int
+term_freq,enough,1,int
+term_freq,best,1,int
+term_freq,modesty,1,int
+term_freq,implementing,1,int
+term_freq,feature,1,int
+term_freq,tighten,1,int
+term_freq,loosen,1,int
+term_freq,outfit,1,int
+term_freq,looser,1,int
+term_freq,offer,1,int
+term_freq,personally,1,int
+term_freq,problem,1,int
+term_freq,regard,1,int
+term_freq,think,1,int
+term_freq,creating,1,int
+term_freq,attract,1,int
+term_freq,rather,1,int
+term_freq,doesnt,1,int
+term_freq,complain,1,int
+term_freq,actually,1,int
+term_freq,shape,5,int
+term_freq,sized,1,int
+term_freq,section,1,int
+term_freq,set,3,int
+term_freq,similar,1,int
+term_freq,abaya,1,int
+term_freq,still,2,int
+term_freq,past,1,int
+term_freq,knee,1,int
+term_freq,not_inclusive,1,int
+term_freq,bigger,2,int
+term_freq,including,1,int
+term_freq,sold,1,int
+term_freq,piece,1,int
+term_freq,hijab,1,int
+term_freq,curvy,1,int
+term_freq,sister,1,int
+term_freq,therefore,1,int
+term_freq,right,1,int
+term_freq,include,1,int
+term_freq,vague,1,int
+term_freq,thinking,1,int
+term_freq,alter,1,int
+term_freq,diverse,1,int
+term_freq,diff,1,int
+term_freq,generally,1,int
+term_freq,represent,1,int
+term_freq,society,1,int
+term_freq,stock,1,int
+term_freq,accessible,1,int
+term_freq,muslimah,1,int
+term_freq,not_sureee,1,int
+term_freq,barely,1,int
+term_freq,buy,1,int
+term_freq,cater,2,int
+term_freq,suitable,1,int
+term_freq,curve,2,int
+term_freq,seen,1,int
+term_freq,slightly,1,int
+term_freq,tighter,1,int
+term_freq,bad,1,int
+term_freq,missing,1,int
+term_freq,getting,1,int
+term_freq,try,1,int
+term_freq,measure,1,int
+term_freq,measurements,2,int
+term_freq,lot,1,int
+term_freq,time,1,int
+term_freq,either,1,int
+term_freq,extreme,1,int
+term_freq,nice,1,int
+term_freq,potential,1,int
+term_freq,exact,1,int
+term_freq,subhanallah,1,int
+term_freq,bringing,1,int
+term_freq,muslim,2,int
+term_freq,fashion,1,int
+term_freq,designer,1,int
+term_freq,understands,1,int
+term_freq,listens,1,int
+term_freq,voice,1,int
+term_freq,diversify,1,int
+term_freq,little,1,int
+term_freq,generous,1,int
+term_freq,fabric,1,int
+term_freq,analyzing,1,int
+term_freq,suggestion,1,int
+term_freq,applying,1,int
+term_freq,change,1,int
+term_freq,separate,1,int
+term_freq,match,1,int
+term_freq,term,1,int
+term_freq,petite_friendly,1,int
+term_freq,friendly_available,1,int
+term_freq,available_height,1,int
+term_freq,height_wide,1,int
+term_freq,wide_scale,1,int
+term_freq,scale_sizing,1,int
+term_freq,sizing_sure,1,int
+term_freq,sure_inclusive,1,int
+term_freq,inclusive_size,1,int
+term_freq,size_needed,1,int
+term_freq,needed_comfortable,1,int
+term_freq,comfortable_fit,2,int
+term_freq,fit_inclusive,1,int
+term_freq,inclusive_inclusive,1,int
+term_freq,inclusive_long,2,int
+term_freq,long_flowing,1,int
+term_freq,flowing_covering,1,int
+term_freq,covering_variety,1,int
+term_freq,variety_design,1,int
+term_freq,design_add,1,int
+term_freq,add_sizes,1,int
+term_freq,sizes_trying,1,int
+term_freq,trying_product,1,int
+term_freq,product_multiple,1,int
+term_freq,multiple_people,1,int
+term_freq,people_fit,1,int
+term_freq,fit_example,1,int
+term_freq,example_see,1,int
+term_freq,see_differently,1,int
+term_freq,differently_fit,1,int
+term_freq,fit_everyone,1,int
+term_freq,everyone_clothes,1,int
+term_freq,clothes_sizes,1,int
+term_freq,sizes_not_just,2,int
+term_freq,not_just_plus,1,int
+term_freq,plus_petite,1,int
+term_freq,petite_accommodate,1,int
+term_freq,accommodate_larger,1,int
+term_freq,larger_sizes,5,int
+term_freq,sizes_provide,1,int
+term_freq,provide_larger,2,int
+term_freq,larger_range,1,int
+term_freq,range_maybe,1,int
+term_freq,maybe_options,1,int
+term_freq,options_petite,1,int
+term_freq,petite_etc,1,int
+term_freq,etc_flexibility,1,int
+term_freq,flexibility_sizing,1,int
+term_freq,sizing_give,1,int
+term_freq,give_variety,1,int
+term_freq,variety_possible,1,int
+term_freq,possible_options,1,int
+term_freq,options_tall,1,int
+term_freq,tall_girl,2,int
+term_freq,girl_slim,1,int
+term_freq,slim_skinny,1,int
+term_freq,skinny_tall,1,int
+term_freq,girl_longer,1,int
+term_freq,longer_trouser,1,int
+term_freq,trouser_longer,1,int
+term_freq,longer_burkinis,1,int
+term_freq,burkinis_short,1,int
+term_freq,short_leading,1,int
+term_freq,leading_ankle,1,int
+term_freq,ankle_exposed,1,int
+term_freq,exposed_not_good,1,int
+term_freq,not_good_increasing,1,int
+term_freq,increasing_sizes,1,int
+term_freq,sizes_plus,1,int
+term_freq,plus_size,4,int
+term_freq,size_woman,1,int
+term_freq,woman_current,1,int
+term_freq,current_not_cater,1,int
+term_freq,not_cater_woman,1,int
+term_freq,woman_not_cover,1,int
+term_freq,not_cover_awrah,1,int
+term_freq,awrah_not_supposed,1,int
+term_freq,not_supposed_fitting,1,int
+term_freq,fitting_skin,1,int
+term_freq,skin_tight,1,int
+term_freq,tight_clothing,1,int
+term_freq,clothing_not_swim,1,int
+term_freq,not_swim_anymore,1,int
+term_freq,anymore_safely,1,int
+term_freq,safely_loose,1,int
+term_freq,loose_selling,1,int
+term_freq,selling_item,1,int
+term_freq,item_separately,1,int
+term_freq,separately_due,1,int
+term_freq,due_smaller,1,int
+term_freq,smaller_top,1,int
+term_freq,top_bottom,5,int
+term_freq,bottom_half,2,int
+term_freq,half_need,1,int
+term_freq,need_plus,1,int
+term_freq,size_options,1,int
+term_freq,options_woman,1,int
+term_freq,woman_clothing,2,int
+term_freq,clothing_say,1,int
+term_freq,say_inclusive,1,int
+term_freq,long_intended,1,int
+term_freq,intended_loose,1,int
+term_freq,loose_sizing,1,int
+term_freq,sizing_issue,1,int
+term_freq,issue_making,1,int
+term_freq,making_sizes,1,int
+term_freq,sizes_adapted,1,int
+term_freq,adapted_body,1,int
+term_freq,body_type,3,int
+term_freq,type_improving,1,int
+term_freq,improving_elasticity,1,int
+term_freq,elasticity_provide,1,int
+term_freq,provide_large,1,int
+term_freq,large_range,1,int
+term_freq,range_sizing,1,int
+term_freq,sizing_suit,1,int
+term_freq,suit_different,1,int
+term_freq,different_body,4,int
+term_freq,body_types,4,int
+term_freq,types_suit,1,int
+term_freq,suit_may,1,int
+term_freq,may_fit,1,int
+term_freq,fit_height,1,int
+term_freq,height_not_width,1,int
+term_freq,not_width_woman,1,int
+term_freq,woman_hip,1,int
+term_freq,hip_chest,1,int
+term_freq,chest_larger,1,int
+term_freq,sizes_take,1,int
+term_freq,take_consideration,2,int
+term_freq,consideration_every,1,int
+term_freq,every_size,1,int
+term_freq,size_oversized,1,int
+term_freq,oversized_people,1,int
+term_freq,people_not_like,1,int
+term_freq,not_like_tight,1,int
+term_freq,tight_look,1,int
+term_freq,look_using,1,int
+term_freq,using_range,1,int
+term_freq,range_model,1,int
+term_freq,model_realistic,1,int
+term_freq,realistic_not_all,1,int
+term_freq,not_all_small,1,int
+term_freq,small_fit,1,int
+term_freq,fit_small,1,int
+term_freq,small_body,1,int
+term_freq,type_struggle,1,int
+term_freq,struggle_typically,1,int
+term_freq,typically_finding,1,int
+term_freq,finding_size,1,int
+term_freq,size_since,1,int
+term_freq,since_almost,1,int
+term_freq,almost_always,1,int
+term_freq,always_available,1,int
+term_freq,available_however,1,int
+term_freq,however_struggle,1,int
+term_freq,struggle_ensuring,1,int
+term_freq,ensuring_size,1,int
+term_freq,size_loose,1,int
+term_freq,loose_not_tight,1,int
+term_freq,not_tight_fit,1,int
+term_freq,fit_giving,1,int
+term_freq,giving_broader,1,int
+term_freq,broader_range,2,int
+term_freq,range_sizes,1,int
+term_freq,sizes_less,1,int
+term_freq,less_skintight,1,int
+term_freq,skintight_stretchy,1,int
+term_freq,stretchy_catering,1,int
+term_freq,catering_sizes,1,int
+term_freq,not_just_common,1,int
+term_freq,common_consider,1,int
+term_freq,consider_shorter,1,int
+term_freq,shorter_yet,1,int
+term_freq,yet_rounder,1,int
+term_freq,rounder_people,1,int
+term_freq,people_taller,1,int
+term_freq,taller_yet,1,int
+term_freq,yet_skinnier,1,int
+term_freq,skinnier_available,1,int
+term_freq,available_petite,1,int
+term_freq,petite_skinny,1,int
+term_freq,skinny_woman,1,int
+term_freq,woman_find,1,int
+term_freq,find_hard,1,int
+term_freq,hard_find,1,int
+term_freq,find_burkini,1,int
+term_freq,burkini_size,1,int
+term_freq,size_never,1,int
+term_freq,never_available,1,int
+term_freq,available_size,1,int
+term_freq,size_recommend,1,int
+term_freq,recommend_size,2,int
+term_freq,size_depending,1,int
+term_freq,depending_usual,1,int
+term_freq,usual_size,1,int
+term_freq,size_example,1,int
+term_freq,example_usually,1,int
+term_freq,usually_not_rlly,1,int
+term_freq,not_rlly_sure,1,int
+term_freq,sure_loose,1,int
+term_freq,loose_recommend,1,int
+term_freq,recommend_show,1,int
+term_freq,show_photo,1,int
+term_freq,photo_look,1,int
+term_freq,look_recommend,1,int
+term_freq,size_ensure,1,int
+term_freq,ensure_full,1,int
+term_freq,full_coverage,1,int
+term_freq,coverage_make,1,int
+term_freq,make_easier,1,int
+term_freq,easier_customer,1,int
+term_freq,customer_see,1,int
+term_freq,see_size,1,int
+term_freq,size_giving,1,int
+term_freq,giving_freedom,1,int
+term_freq,freedom_chose,1,int
+term_freq,chose_size,1,int
+term_freq,size_prevents,1,int
+term_freq,prevents_ppl,1,int
+term_freq,ppl_purchasing,1,int
+term_freq,purchasing_returning,1,int
+term_freq,returning_maybe,1,int
+term_freq,maybe_bit,1,int
+term_freq,bit_inclusive,1,int
+term_freq,inclusive_tall,1,int
+term_freq,tall_slim,2,int
+term_freq,slim_girl,1,int
+term_freq,girl_tall,1,int
+term_freq,tall_wider,1,int
+term_freq,wider_people,1,int
+term_freq,people_difficult,1,int
+term_freq,difficult_finding,1,int
+term_freq,finding_burkini,1,int
+term_freq,burkini_cover,1,int
+term_freq,cover_body,1,int
+term_freq,body_loose,1,int
+term_freq,loose_reach,1,int
+term_freq,reach_ankle,1,int
+term_freq,ankle_wrist,1,int
+term_freq,wrist_give,1,int
+term_freq,give_accurate,1,int
+term_freq,accurate_sizing,1,int
+term_freq,sizing_aware,1,int
+term_freq,aware_different,1,int
+term_freq,types_size,1,int
+term_freq,size_not_fit,1,int
+term_freq,not_fit_use,1,int
+term_freq,use_different,1,int
+term_freq,different_strategy,1,int
+term_freq,strategy_increase,1,int
+term_freq,increase_inclusivity,1,int
+term_freq,inclusivity_use,1,int
+term_freq,use_drawstring,1,int
+term_freq,drawstring_zip,1,int
+term_freq,zip_area,1,int
+term_freq,area_adjustable,1,int
+term_freq,adjustable_skirt,1,int
+term_freq,skirt_covering,1,int
+term_freq,covering_bottom,1,int
+term_freq,bottom_area,1,int
+term_freq,area_made,1,int
+term_freq,made_longer,1,int
+term_freq,longer_shorter,1,int
+term_freq,shorter_depending,1,int
+term_freq,depending_need,1,int
+term_freq,need_tied,1,int
+term_freq,tied_around,1,int
+term_freq,around_waist,1,int
+term_freq,waist_depending,1,int
+term_freq,depending_preference,1,int
+term_freq,preference_making,1,int
+term_freq,making_making,1,int
+term_freq,making_longer,1,int
+term_freq,longer_light,1,int
+term_freq,light_wait,1,int
+term_freq,wait_clothes,1,int
+term_freq,clothes_tall,1,int
+term_freq,tall_struggle,1,int
+term_freq,struggle_find,1,int
+term_freq,find_catering,1,int
+term_freq,catering_shorter,1,int
+term_freq,shorter_taller,1,int
+term_freq,taller_people,1,int
+term_freq,people_woman,1,int
+term_freq,woman_thicker,1,int
+term_freq,thicker_figure,1,int
+term_freq,figure_loose,1,int
+term_freq,loose_enough,1,int
+term_freq,enough_cover,1,int
+term_freq,cover_sure,1,int
+term_freq,sure_sizes,1,int
+term_freq,sizes_available,2,int
+term_freq,available_every,1,int
+term_freq,every_body,1,int
+term_freq,type_size,1,int
+term_freq,size_best,1,int
+term_freq,best_modesty,1,int
+term_freq,modesty_implementing,1,int
+term_freq,implementing_adjustable,1,int
+term_freq,adjustable_feature,1,int
+term_freq,feature_tighten,1,int
+term_freq,tighten_loosen,1,int
+term_freq,loosen_clothes,1,int
+term_freq,clothes_outfit,1,int
+term_freq,outfit_looser,1,int
+term_freq,looser_offer,1,int
+term_freq,offer_petite,1,int
+term_freq,petite_range,1,int
+term_freq,range_tall,1,int
+term_freq,tall_range,1,int
+term_freq,range_personally,1,int
+term_freq,personally_problem,1,int
+term_freq,problem_regard,1,int
+term_freq,regard_sizing,1,int
+term_freq,sizing_think,1,int
+term_freq,think_creating,1,int
+term_freq,creating_wider,1,int
+term_freq,wider_sizing,1,int
+term_freq,sizing_range,1,int
+term_freq,range_inclusive,1,int
+term_freq,inclusive_attract,1,int
+term_freq,attract_people,1,int
+term_freq,people_inclusive,1,int
+term_freq,inclusive_plus,1,int
+term_freq,plus_sizes,2,int
+term_freq,sizes_clothing,1,int
+term_freq,clothing_loose,1,int
+term_freq,loose_rather,1,int
+term_freq,rather_size,1,int
+term_freq,size_fit,1,int
+term_freq,fit_usually,1,int
+term_freq,usually_doesnt,1,int
+term_freq,doesnt_fit,1,int
+term_freq,fit_tight,1,int
+term_freq,tight_fitting,1,int
+term_freq,fitting_complain,1,int
+term_freq,complain_actually,1,int
+term_freq,actually_consider,1,int
+term_freq,consider_people,1,int
+term_freq,people_different,2,int
+term_freq,different_shape,1,int
+term_freq,shape_petite,1,int
+term_freq,petite_plus,2,int
+term_freq,plus_sized,1,int
+term_freq,sized_section,1,int
+term_freq,section_design,1,int
+term_freq,design_comfortable,1,int
+term_freq,fit_set,1,int
+term_freq,set_top,2,int
+term_freq,bottom_similar,1,int
+term_freq,similar_sizes,1,int
+term_freq,sizes_abaya,1,int
+term_freq,abaya_larger,1,int
+term_freq,sizes_still,2,int
+term_freq,still_loose,1,int
+term_freq,loose_provide,1,int
+term_freq,still_long,1,int
+term_freq,long_top,1,int
+term_freq,top_covering,1,int
+term_freq,covering_past,1,int
+term_freq,past_knee,1,int
+term_freq,knee_sizing,1,int
+term_freq,sizing_typically,1,int
+term_freq,typically_not_inclusive,1,int
+term_freq,not_inclusive_plus,1,int
+term_freq,size_body,1,int
+term_freq,body_small,1,int
+term_freq,small_sizes,1,int
+term_freq,sizes_longer,1,int
+term_freq,longer_less,1,int
+term_freq,less_tight,1,int
+term_freq,tight_bigger,1,int
+term_freq,bigger_maybe,1,int
+term_freq,maybe_including,1,int
+term_freq,including_options,1,int
+term_freq,options_people,1,int
+term_freq,body_sizes,1,int
+term_freq,sizes_tall,1,int
+term_freq,slim_short,1,int
+term_freq,short_large,1,int
+term_freq,large_maybe,1,int
+term_freq,maybe_trouser,1,int
+term_freq,trouser_top,1,int
+term_freq,top_sold,1,int
+term_freq,sold_separately,1,int
+term_freq,separately_selling,1,int
+term_freq,selling_piece,1,int
+term_freq,piece_set,1,int
+term_freq,bottom_hijab,1,int
+term_freq,hijab_different,1,int
+term_freq,different_size,1,int
+term_freq,size_top,1,int
+term_freq,bottom_curvy,1,int
+term_freq,curvy_sister,1,int
+term_freq,sister_find,1,int
+term_freq,find_bottom,1,int
+term_freq,half_larger,1,int
+term_freq,larger_therefore,1,int
+term_freq,therefore_fit,1,int
+term_freq,fit_never,1,int
+term_freq,never_right,1,int
+term_freq,right_include,1,int
+term_freq,include_vague,1,int
+term_freq,vague_fit,1,int
+term_freq,fit_body,1,int
+term_freq,body_shape,3,int
+term_freq,shape_thinking,1,int
+term_freq,thinking_different,1,int
+term_freq,different_types,1,int
+term_freq,types_body,1,int
+term_freq,shape_alter,1,int
+term_freq,alter_sizes,1,int
+term_freq,sizes_petite,1,int
+term_freq,size_tall,1,int
+term_freq,tall_sizing,1,int
+term_freq,sizing_find,1,int
+term_freq,find_diverse,1,int
+term_freq,diverse_set,1,int
+term_freq,set_model,1,int
+term_freq,model_diff,1,int
+term_freq,diff_body,1,int
+term_freq,types_generally,1,int
+term_freq,generally_sizes,1,int
+term_freq,sizes_represent,1,int
+term_freq,represent_woman,1,int
+term_freq,woman_society,1,int
+term_freq,society_maybe,1,int
+term_freq,maybe_stock,1,int
+term_freq,stock_sure,1,int
+term_freq,sure_accessible,1,int
+term_freq,accessible_muslimah,1,int
+term_freq,muslimah_bigger,1,int
+term_freq,bigger_chest,1,int
+term_freq,chest_sizes,1,int
+term_freq,sizes_not_sureee,1,int
+term_freq,not_sureee_barely,1,int
+term_freq,barely_buy,1,int
+term_freq,buy_cater,1,int
+term_freq,cater_petite,1,int
+term_freq,petite_woman,1,int
+term_freq,clothing_suitable,1,int
+term_freq,suitable_woman,1,int
+term_freq,woman_curve,1,int
+term_freq,curve_seen,1,int
+term_freq,seen_slightly,1,int
+term_freq,slightly_tighter,1,int
+term_freq,tighter_look,1,int
+term_freq,look_bad,1,int
+term_freq,bad_people,1,int
+term_freq,people_curve,1,int
+term_freq,curve_look,1,int
+term_freq,look_always,1,int
+term_freq,always_missing,1,int
+term_freq,missing_maybe,1,int
+term_freq,maybe_getting,1,int
+term_freq,getting_model,1,int
+term_freq,model_different,1,int
+term_freq,different_sizes,2,int
+term_freq,sizes_try,1,int
+term_freq,try_measure,1,int
+term_freq,measure_slim,1,int
+term_freq,slim_plus,1,int
+term_freq,sizes_half,1,int
+term_freq,half_sizes,1,int
+term_freq,sizes_not_all,2,int
+term_freq,not_all_woman,2,int
+term_freq,woman_measurements,1,int
+term_freq,measurements_lot,1,int
+term_freq,lot_time,1,int
+term_freq,time_either,1,int
+term_freq,either_fit,1,int
+term_freq,fit_extreme,1,int
+term_freq,extreme_nice,1,int
+term_freq,nice_cater,1,int
+term_freq,cater_figure,1,int
+term_freq,figure_potential,1,int
+term_freq,potential_sizes,1,int
+term_freq,woman_exact,1,int
+term_freq,exact_measurements,1,int
+term_freq,measurements_subhanallah,1,int
+term_freq,subhanallah_bringing,1,int
+term_freq,bringing_body,1,int
+term_freq,types_muslim,1,int
+term_freq,muslim_woman,2,int
+term_freq,woman_different,1,int
+term_freq,sizes_fashion,1,int
+term_freq,fashion_designer,1,int
+term_freq,designer_understands,1,int
+term_freq,understands_listens,1,int
+term_freq,listens_voice,1,int
+term_freq,voice_muslim,1,int
+term_freq,woman_larger,1,int
+term_freq,available_take,1,int
+term_freq,consideration_different,1,int
+term_freq,shape_diversify,1,int
+term_freq,diversify_model,1,int
+term_freq,model_little,1,int
+term_freq,little_bit,1,int
+term_freq,bit_generous,1,int
+term_freq,generous_fabric,1,int
+term_freq,fabric_analyzing,1,int
+term_freq,analyzing_customer,1,int
+term_freq,customer_suggestion,1,int
+term_freq,suggestion_applying,1,int
+term_freq,applying_change,1,int
+term_freq,change_separate,1,int
+term_freq,separate_top,1,int
+term_freq,bottom_match,1,int
+term_freq,match_shape,1,int
+term_freq,shape_broader,1,int
+term_freq,range_term,1,int
+term_freq,term_people,1,int
+term_freq,people_height,1,int
+,,,
+meaningful_terms,petite,8,int
+meaningful_terms,available,6,int
+meaningful_terms,height,3,int
+meaningful_terms,sizing,9,int
+meaningful_terms,sure,4,int
+meaningful_terms,inclusive,7,int
+meaningful_terms,size,19,int
+meaningful_terms,comfortable,2,int
+meaningful_terms,long,3,int
+meaningful_terms,covering,3,int
+meaningful_terms,variety,2,int
+meaningful_terms,design,2,int
+meaningful_terms,sizes,24,int
+meaningful_terms,people,10,int
+meaningful_terms,example,2,int
+meaningful_terms,clothes,3,int
+meaningful_terms,not_just,2,int
+meaningful_terms,plus,8,int
+meaningful_terms,larger,7,int
+meaningful_terms,provide,3,int
+meaningful_terms,range,8,int
+meaningful_terms,maybe,6,int
+meaningful_terms,options,4,int
+meaningful_terms,give,2,int
+meaningful_terms,tall,8,int
+meaningful_terms,girl,3,int
+meaningful_terms,slim,4,int
+meaningful_terms,skinny,2,int
+meaningful_terms,longer,5,int
+meaningful_terms,trouser,2,int
+meaningful_terms,short,2,int
+meaningful_terms,ankle,2,int
+meaningful_terms,woman,13,int
+meaningful_terms,fitting,2,int
+meaningful_terms,tight,4,int
+meaningful_terms,clothing,4,int
+meaningful_terms,loose,8,int
+meaningful_terms,selling,2,int
+meaningful_terms,separately,2,int
+meaningful_terms,bottom,7,int
+meaningful_terms,half,3,int
+meaningful_terms,need,2,int
+meaningful_terms,making,3,int
+meaningful_terms,body,13,int
+meaningful_terms,type,3,int
+meaningful_terms,large,2,int
+meaningful_terms,suit,2,int
+meaningful_terms,different,10,int
+meaningful_terms,types,5,int
+meaningful_terms,chest,2,int
+meaningful_terms,take,2,int
+meaningful_terms,consideration,2,int
+meaningful_terms,every,2,int
+meaningful_terms,look,4,int
+meaningful_terms,model,4,int
+meaningful_terms,not_all,3,int
+meaningful_terms,small,3,int
+meaningful_terms,struggle,3,int
+meaningful_terms,typically,2,int
+meaningful_terms,finding,2,int
+meaningful_terms,always,2,int
+meaningful_terms,giving,2,int
+meaningful_terms,broader,2,int
+meaningful_terms,less,2,int
+meaningful_terms,catering,2,int
+meaningful_terms,consider,2,int
+meaningful_terms,shorter,3,int
+meaningful_terms,taller,2,int
+meaningful_terms,find,5,int
+meaningful_terms,burkini,2,int
+meaningful_terms,never,2,int
+meaningful_terms,recommend,3,int
+meaningful_terms,depending,3,int
+meaningful_terms,usually,2,int
+meaningful_terms,customer,2,int
+meaningful_terms,wider,2,int
+meaningful_terms,cover,2,int
+meaningful_terms,area,2,int
+meaningful_terms,adjustable,2,int
+meaningful_terms,figure,2,int
+meaningful_terms,shape,5,int
+meaningful_terms,still,2,int
+meaningful_terms,bigger,2,int
+meaningful_terms,cater,2,int
+meaningful_terms,curve,2,int
+meaningful_terms,measurements,2,int
+meaningful_terms,muslim,2,int
+meaningful_terms,comfortable_fit,2,int
+meaningful_terms,inclusive_long,2,int
+meaningful_terms,sizes_not_just,2,int
+meaningful_terms,larger_sizes,5,int
+meaningful_terms,provide_larger,2,int
+meaningful_terms,tall_girl,2,int
+meaningful_terms,plus_size,4,int
+meaningful_terms,top_bottom,5,int
+meaningful_terms,bottom_half,2,int
+meaningful_terms,woman_clothing,2,int
+meaningful_terms,body_type,3,int
+meaningful_terms,different_body,4,int
+meaningful_terms,body_types,4,int
+meaningful_terms,take_consideration,2,int
+meaningful_terms,broader_range,2,int
+meaningful_terms,recommend_size,2,int
+meaningful_terms,tall_slim,2,int
+meaningful_terms,sizes_available,2,int
+meaningful_terms,plus_sizes,2,int
+meaningful_terms,people_different,2,int
+meaningful_terms,petite_plus,2,int
+meaningful_terms,set_top,2,int
+meaningful_terms,sizes_still,2,int
+meaningful_terms,body_shape,3,int
+meaningful_terms,different_sizes,2,int
+meaningful_terms,sizes_not_all,2,int
+meaningful_terms,not_all_woman,2,int
+meaningful_terms,muslim_woman,2,int
+,,,
+top_terms,sizes,24,int
+top_terms,size,19,int
+top_terms,woman,13,int
+top_terms,body,13,int
+top_terms,people,10,int
+top_terms,different,10,int
+top_terms,sizing,9,int
+top_terms,petite,8,int
+top_terms,plus,8,int
+top_terms,range,8,int
+,,,
+data_q29,Modest swimwear,[ 0  0 39 34],ndarray
+data_q29,Everyday wear,[ 9 48 32  6],ndarray
+,,,
+product_names,How often do you purchase modest swimwear?,Modest swimwear,str
+product_names,How often do you wear modest swimwear?,Modest swimwear,str
+product_names,Modest swimwear,Modest swimwear,str
+product_names,"Everyday wear modest clothing (e.g. thobe,shalwar, thoub, baati, abaya etc..)",Everyday wear,str
+product_names,Do you feel included in conversations about what modest swimwear should look like or offer?,Modest swimwear,str
+,,,
+encoding_info,age_encoded,"Original: What is your age group?, Order: ['18-24', '25-34', '35-44', '45-54', '55-64']",str
+encoding_info,income_encoded,"Original: What is your approximate monthly personal income (after tax)?, Order: ['Under £1,000', '£1,000–£1,999', '£2,000–£2,999', '£3,000–£4,000', 'Over £4,000', 'Prefer not to say']",str
+encoding_info,religious_encoded,"Original: How would you describe your level of religious observance?, Order: ['Not very observant', 'Observant', 'Very observant', 'Prefer not to say']",str
+,,,
+feature_variability,q24_sentiment,0.092245463,float
+feature_variability,age_encoded,1.980262297,float
+feature_variability,income_encoded,1.956193858,float
+feature_variability,religious_encoded,0.519121796,float
+,,,
+top_15,people,26,int
+top_15,muslim,25,int
+top_15,modesty,17,int
+top_15,wear,15,int
+top_15,modest,15,int
+top_15,women,14,int
+top_15,like,14,int
+top_15,should,11,int
+top_15,even,10,int
+top_15,hijab,10,int
+top_15,think,10,int
+top_15,more,10,int
+top_15,speak,8,int
+top_15,really,8,int
+top_15,them,8,int
+,,,
+choice_counts,I refer to Islamic sources (e.g. Qur’an or hadith).,64,int
+choice_counts,"I make decisions independently, based on personal judgement.",56,int
+choice_counts,I speak to friends.,20,int
+choice_counts,I speak to family members.,35,int
+choice_counts,I look at social media or influencers.,16,int
+choice_counts,I speak with my husband.,10,int
+choice_counts,I follow what is available in shops or online.,27,int
+choice_counts,I speak to an imam or qualified scholars.,8,int
+choice_counts,No one influences my decision.,5,int
+,,,
+category_mapping,I refer to Islamic sources (e.g. Qur'an or hadith).,Islamic sources,str
+category_mapping,I refer to Islamic sources (e.g. Qur'an or hadith),Islamic sources,str
+category_mapping,Islamic sources,Islamic sources,str
+category_mapping,I make decisions independently,Personal judgement,str
+category_mapping,based on personal judgement.,Personal judgement,str
+category_mapping,personal judgement,Personal judgement,str
+category_mapping,I speak to family members.,Family members,str
+category_mapping,I follow what is available in shops or online.,Available options,str
+category_mapping,I speak to friends.,Friends,str
+category_mapping,I look at social media or influencers.,Social media,str
+category_mapping,I speak with my husband.,Husband,str
+category_mapping,I speak to an imam or qualified scholars.,Scholars,str
+category_mapping,No one influences my decision.,No one,str
+,,,
+mapped_counts,Islamic sources,64,int
+mapped_counts,Personal judgement,56,int
+mapped_counts,Friends,20,int
+mapped_counts,Family members,35,int
+mapped_counts,Social media,16,int
+mapped_counts,Husband,10,int
+mapped_counts,Available options,27,int
+mapped_counts,Scholars,8,int
+mapped_counts,No one,5,int
+,,,
+,,,
+SUMMARY,,,
+Total dictionaries documented:,34,,

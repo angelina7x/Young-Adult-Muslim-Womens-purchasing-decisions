@@ -1,0 +1,59 @@
+Q17 DETAILED ANALYSIS: Reasons for Feature Selection
+----------
+
+Total responses analysed: 81
+
+THEME ANALYSIS:
+----------
+Comfort Practicality: 55 responses
+Modesty Coverage: 40 responses
+Hijab Design: 35 responses
+Religious Cultural: 32 responses
+Material Properties: 29 responses
+Safety Functionality: 20 responses
+
+SENTIMENT ANALYSIS:
+----------
+Positive: 48 responses
+Neutral: 31 responses
+Negative: 2 responses
+
+TOP WORDS:
+----------
+cover: 27
+dry: 21
+hijab: 21
+fit: 19
+water: 18
+comfort: 17
+body: 14
+important: 13
+fast: 13
+feel: 13
+
+THEME EXAMPLES:
+----------
+
+Modesty Coverage:
+  - It’s important for me that if I buy a hijabi friendly swimwear that it comes with a hijab and it doe...
+  - The reason: One of the options was a Built-in hijab or head cover. I chose that because I normally w...
+
+Comfort Practicality:
+  - A lightweight,fast drying material to still give it that swimwear feel
+  - They are usually a lot heavier and thicker so they take a lot longer to dry than a regular swimsuit....
+
+Material Properties:
+  - A lightweight,fast drying material to still give it that swimwear feel
+  -  I feel like it should be inclusive and it should have the ability to dry as Muslim women do not hav...
+
+Hijab Design:
+  - They are usually a lot heavier and thicker so they take a lot longer to dry than a regular swimsuit....
+  - My hijab easily slips off in the water so I need something that will stay on my head 
+
+Safety Functionality:
+  - They are usually a lot heavier and thicker so they take a lot longer to dry than a regular swimsuit....
+  - The reason: One of the options was a Built-in hijab or head cover. I chose that because I normally w...
+
+Religious Cultural:
+  -  I feel like it should be inclusive and it should have the ability to dry as Muslim women do not hav...
+  - The reason: One of the options was a Built-in hijab or head cover. I chose that because I normally w...

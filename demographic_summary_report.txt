@@ -1,0 +1,42 @@
+DEMOGRAPHIC SUMMARY REPORT
+========================================
+
+Total Respondents: 103
+
+AGE DISTRIBUTION:
+--------------------
+18-24: 80 (77.7%)
+25-34: 16 (15.5%)
+35-44: 4 (3.9%)
+45-54: 1 (1.0%)
+55-64: 2 (1.9%)
+
+RELIGIOUS OBSERVANCE:
+-------------------------
+Not very observant: 9 (8.7%)
+Observant: 65 (63.1%)
+Very observant: 28 (27.2%)
+Prefer not to say: 1 (1.0%)
+
+INCOME DISTRIBUTION:
+----------------------
+Under £1,000: 36 (35.0%)
+£1,000–£1,999: 25 (24.3%)
+£2,000–£2,999: 10 (9.7%)
+£3,000–£4,000: 3 (2.9%)
+Over £4,000: 3 (2.9%)
+Prefer not to say: 26 (25.2%)
+
+ETHNICITY DISTRIBUTION:
+------------------------
+Balkan: 1 (1.0%)
+Southeast/East Asian (e.g. Malaysian, Indonesian): 2 (1.9%)
+Central Asian: 3 (2.9%)
+Mixed: 3 (2.9%)
+Caribbean: 4 (3.9%)
+White European (e.g. British, Polish, French): 5 (4.9%)
+North African: 8 (7.8%)
+Levantine (e.g. Palestinian, Syrian, Lebanese): 10 (9.7%)
+West Asian (Gulf, Iraqi, Türkiye, UAE): 13 (12.6%)
+African (e.g. Somali, Nigerian, Sudanese): 27 (26.2%)
+South Asian (e.g. Pakistani, Indian, Bangladeshi): 45 (43.7%)
